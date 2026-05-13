@@ -1,5 +1,4 @@
-// ======================== DATA LENGKAP ANGGOTA ========================
-
+// ======================== DATA ANGGOTA DEFAULT ========================
 const defaultMembers = [
   {
     code: "26.01.001",
@@ -7,6 +6,7 @@ const defaultMembers = [
     gender: "L",
     division: "Badan Pengawas Harian",
     role: "Ketua Umum",
+    isActive: true,
   },
   {
     code: "26.01.002",
@@ -14,6 +14,7 @@ const defaultMembers = [
     gender: "L",
     division: "Badan Pengawas Harian",
     role: "Wakil Ketua Umum",
+    isActive: true,
   },
   {
     code: "26.01.003",
@@ -21,6 +22,7 @@ const defaultMembers = [
     gender: "P",
     division: "Badan Pengawas Harian",
     role: "Sekretaris I",
+    isActive: true,
   },
   {
     code: "26.01.004",
@@ -28,6 +30,7 @@ const defaultMembers = [
     gender: "P",
     division: "Badan Pengawas Harian",
     role: "Sekretaris II",
+    isActive: true,
   },
   {
     code: "26.01.005",
@@ -35,6 +38,7 @@ const defaultMembers = [
     gender: "P",
     division: "Badan Pengawas Harian",
     role: "Bendahara I",
+    isActive: true,
   },
   {
     code: "26.01.006",
@@ -42,6 +46,7 @@ const defaultMembers = [
     gender: "L",
     division: "Badan Pengawas Harian",
     role: "Bendahara II",
+    isActive: true,
   },
   {
     code: "26.02.001",
@@ -49,6 +54,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Ketua Divisi",
+    isActive: true,
   },
   {
     code: "26.02.002",
@@ -56,6 +62,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.003",
@@ -63,6 +70,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.004",
@@ -70,6 +78,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.005",
@@ -77,6 +86,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.006",
@@ -84,6 +94,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.007",
@@ -91,6 +102,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.02.008",
@@ -98,6 +110,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Keagamaan & Kemasjidan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.001",
@@ -105,6 +118,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Hubungan Masyarakat",
     role: "Plt. Ketua Umum",
+    isActive: true,
   },
   {
     code: "26.03.002",
@@ -112,6 +126,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Hubungan Masyarakat",
     role: "Ketua Divisi Humas",
+    isActive: true,
   },
   {
     code: "26.03.003",
@@ -119,6 +134,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.004",
@@ -126,6 +142,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.005",
@@ -133,6 +150,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.006",
@@ -140,6 +158,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.007",
@@ -147,6 +166,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.008",
@@ -154,6 +174,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.03.009",
@@ -161,6 +182,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Hubungan Masyarakat",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.001",
@@ -168,6 +190,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Ketua Divisi",
+    isActive: true,
   },
   {
     code: "26.04.002",
@@ -175,6 +198,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.003",
@@ -182,6 +206,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.004",
@@ -189,6 +214,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.005",
@@ -196,6 +222,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.006",
@@ -203,6 +230,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.04.007",
@@ -210,6 +238,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Peringatan Hari Besar Islam",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.001",
@@ -217,6 +246,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Pengembangan SDM",
     role: "Ketua Divisi",
+    isActive: true,
   },
   {
     code: "26.05.002",
@@ -224,6 +254,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.003",
@@ -231,6 +262,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.004",
@@ -238,6 +270,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.005",
@@ -245,6 +278,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.006",
@@ -252,6 +286,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.007",
@@ -259,6 +294,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.05.008",
@@ -266,6 +302,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Pengembangan SDM",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.001",
@@ -273,6 +310,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Kesekretariatan",
     role: "Ketua Divisi",
+    isActive: true,
   },
   {
     code: "26.06.002",
@@ -280,6 +318,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.003",
@@ -287,6 +326,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.004",
@@ -294,6 +334,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.005",
@@ -301,6 +342,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.006",
@@ -308,6 +350,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.007",
@@ -315,6 +358,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.06.008",
@@ -322,6 +366,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Kesekretariatan",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.001",
@@ -329,6 +374,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Ketua Divisi",
+    isActive: true,
   },
   {
     code: "26.07.002",
@@ -336,6 +382,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.003",
@@ -343,6 +390,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.004",
@@ -350,6 +398,7 @@ const defaultMembers = [
     gender: "P",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.005",
@@ -357,6 +406,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.006",
@@ -364,6 +414,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.007",
@@ -371,6 +422,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.07.008",
@@ -378,6 +430,7 @@ const defaultMembers = [
     gender: "L",
     division: "Divisi Publikasi Dekorasi & Dokumentasi",
     role: "Anggota",
+    isActive: true,
   },
   {
     code: "26.08.001",
@@ -385,6 +438,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.002",
@@ -392,6 +446,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.003",
@@ -399,6 +454,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.004",
@@ -406,6 +462,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.005",
@@ -413,6 +470,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.006",
@@ -420,6 +478,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.007",
@@ -427,6 +486,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.008",
@@ -434,6 +494,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.009",
@@ -441,6 +502,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.010",
@@ -448,6 +510,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.011",
@@ -455,6 +518,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.012",
@@ -462,6 +526,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.013",
@@ -469,6 +534,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.014",
@@ -476,6 +542,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.015",
@@ -483,6 +550,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.016",
@@ -490,6 +558,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.017",
@@ -497,6 +566,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.018",
@@ -504,6 +574,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.019",
@@ -511,6 +582,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.020",
@@ -518,6 +590,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.021",
@@ -525,6 +598,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.022",
@@ -532,6 +606,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.023",
@@ -539,6 +614,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.024",
@@ -546,6 +622,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.025",
@@ -553,6 +630,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.026",
@@ -560,6 +638,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.027",
@@ -567,6 +646,7 @@ const defaultMembers = [
     gender: "P",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.028",
@@ -574,6 +654,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.029",
@@ -581,6 +662,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.030",
@@ -588,6 +670,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.031",
@@ -595,6 +678,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.032",
@@ -602,6 +686,7 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
   {
     code: "26.08.033",
@@ -609,479 +694,478 @@ const defaultMembers = [
     gender: "L",
     division: "Anggota Pasif",
     role: "Anggota Pasif",
+    isActive: false,
   },
 ];
 
 // ======================== KONSTANTA ========================
-const IURAN_PER_MINGGU = 2000;
-const TANGGAL_MULAI_TUNGGAKAN = new Date(2026, 4, 8); // 8 Mei 2026
+const IURAN = 2000;
+const TANGGAL_MULAI = new Date(2026, 4, 8);
 
-// ======================== VARIABEL GLOBAL ========================
-let members = [];
-let transactions = [];
-let payments = [];
-let chartInstance = null;
-let selectedMemberForPayment = null;
+// ======================== VARIABEL ========================
+let members = [],
+  transactions = [],
+  payments = [],
+  chart = null,
+  selectedMember = null,
+  currentFilter = { start: null, end: null, sort: "date-desc" };
+let isProcessingPayment = false; // Flag untuk menghindari double processing
 
-// ======================== CEK APAKAH ANGGOTA AKTIF ========================
-function isMemberActive(member) {
-  return member.division !== "Anggota Pasif";
-}
-
-// ======================== CEK STATUS TUNGGAKAN AKTIF ========================
-function isArrearsActive() {
-  const today = new Date();
-  const todayDate = new Date(
-    today.getFullYear(),
-    today.getMonth(),
-    today.getDate(),
-  );
-  const startDate = new Date(
-    TANGGAL_MULAI_TUNGGAKAN.getFullYear(),
-    TANGGAL_MULAI_TUNGGAKAN.getMonth(),
-    TANGGAL_MULAI_TUNGGAKAN.getDate(),
-  );
-  return todayDate >= startDate;
-}
-
-// ======================== FUNGSI TUNGGAKAN ========================
-
-function getWeekNumber(date) {
-  const d = new Date(date);
-  const year = d.getFullYear();
-  const firstJan = new Date(year, 0, 1);
-  const days = Math.floor((d - firstJan) / (24 * 60 * 60 * 1000));
-  return Math.ceil((days + firstJan.getDay() + 1) / 7);
-}
-
-/**
- * Mendapatkan minggu-minggu yang sudah LEWAT (sudah melewati hari Jumat)
- * Minggu ini (8-14 Mei) dianggap LEWAT jika hari ini sudah lewat Jumat
- */
-function getWeeksThatHavePassed() {
-  const today = new Date();
-  const weeks = [];
-
-  let currentFriday = new Date(TANGGAL_MULAI_TUNGGAKAN);
-
-  // Loop setiap Jumat
-  while (currentFriday <= today) {
-    // Jika hari ini sudah melewati atau sama dengan Jumat minggu ini
-    // Maka minggu ini dianggap sudah LEWAT
-    if (currentFriday <= today) {
-      weeks.push({
-        weekNumber: getWeekNumber(currentFriday),
-        startDate: new Date(currentFriday),
-        endDate: new Date(currentFriday.setDate(currentFriday.getDate() + 6)),
-        year: currentFriday.getFullYear(),
-        month: currentFriday.getMonth(),
-      });
-    }
-    currentFriday = new Date(currentFriday);
-    currentFriday.setDate(currentFriday.getDate() + 7);
+// ======================== MIGRASI DATA LAMA OTOMATIS (TANPA MENGHAPUS DATA LAMA) ========================
+function migrateOldData() {
+  // Cek apakah sudah ada data di storage baru
+  if (localStorage.getItem("irmanufa_final")) {
+    return false; // Sudah ada data baru, tidak perlu migrasi
   }
 
-  return weeks;
-}
+  console.log("🔍 Mencari data lama untuk migrasi...");
 
-/**
- * Menghitung tunggakan seorang anggota
- * - Tunggakan dihitung untuk minggu-minggu yang sudah LEWAT
- * - Minggu ini (8-14 Mei) termasuk LEWAT jika hari ini sudah lewat atau sama dengan Jumat
- */
-function calculateArrears(memberCode) {
-  const member = members.find((m) => m.code === memberCode);
+  // Daftar semua kemungkinan key lama
+  const oldMemberKeys = [
+    "irmanufa_members",
+    "irmanufa_members_v4",
+    "irmanufa_members_v5",
+    "irmanufa_members_v6",
+    "irmanufa_members_final",
+  ];
+  const oldTransactionKeys = [
+    "irmanufa_transactions",
+    "irmanufa_transactions_v4",
+    "irmanufa_transactions_v5",
+    "irmanufa_transactions_v6",
+    "irmanufa_transactions_final",
+  ];
+  const oldPaymentKeys = [
+    "irmanufa_payments",
+    "irmanufa_payments_v4",
+    "irmanufa_payments_v5",
+    "irmanufa_payments_v6",
+    "irmanufa_payments_final",
+  ];
 
-  // Anggota pasif tidak punya tunggakan
-  if (!member || !isMemberActive(member)) {
-    return {
-      totalOwed: 0,
-      weeksCount: 0,
-      isFullyPaid: true,
-      recommendedPayment: IURAN_PER_MINGGU,
-    };
-  }
+  let migratedMembers = null,
+    migratedTransactions = null,
+    migratedPayments = null;
 
-  if (!isArrearsActive()) {
-    return {
-      totalOwed: 0,
-      weeksCount: 0,
-      isFullyPaid: true,
-      recommendedPayment: IURAN_PER_MINGGU,
-    };
-  }
-
-  // Catat pembayaran per minggu
-  const paidWeeks = new Map();
-
-  const memberPayments = payments
-    .filter((p) => p.memberCode === memberCode)
-    .sort((a, b) => new Date(a.date) - new Date(b.date));
-
-  for (const payment of memberPayments) {
-    const paymentDate = new Date(payment.date);
-    if (paymentDate < TANGGAL_MULAI_TUNGGAKAN) continue;
-
-    const weekNumber = getWeekNumber(paymentDate);
-    const weekKey = `${paymentDate.getFullYear()}-W${weekNumber}`;
-    const currentPaid = paidWeeks.get(weekKey) || 0;
-    paidWeeks.set(weekKey, currentPaid + payment.amount);
-  }
-
-  // Ambil minggu yang sudah lewat
-  const passedWeeks = getWeeksThatHavePassed();
-  let totalOwed = 0;
-  let weeksOwedCount = 0;
-
-  for (const week of passedWeeks) {
-    const weekKey = `${week.year}-W${week.weekNumber}`;
-    const paid = paidWeeks.get(weekKey) || 0;
-
-    if (paid < IURAN_PER_MINGGU) {
-      weeksOwedCount++;
-      totalOwed += IURAN_PER_MINGGU - paid;
+  // Cari data anggota
+  for (const key of oldMemberKeys) {
+    const data = localStorage.getItem(key);
+    if (data) {
+      try {
+        migratedMembers = JSON.parse(data);
+        console.log(
+          `✅ Anggota ditemukan di: ${key} (${migratedMembers.length} data)`,
+        );
+        break;
+      } catch (e) {}
     }
   }
 
-  // Rekomendasi bayar = total tunggakan + iuran minggu ini
-  const recommendedPayment = totalOwed + IURAN_PER_MINGGU;
-
-  return {
-    totalOwed: totalOwed,
-    weeksCount: weeksOwedCount,
-    isFullyPaid: totalOwed === 0,
-    recommendedPayment: recommendedPayment,
-  };
-}
-
-function getAllArrearsStatus() {
-  return members.map((member) => {
-    const arrears = calculateArrears(member.code);
-    const lastPayment = payments
-      .filter((p) => p.memberCode === member.code)
-      .sort((a, b) => new Date(b.date) - new Date(a.date))[0];
-
-    return {
-      ...member,
-      totalOwed: arrears.totalOwed,
-      weeksOwedCount: arrears.weeksCount,
-      isFullyPaid: arrears.isFullyPaid,
-      recommendedPayment: arrears.recommendedPayment,
-      isActive: isMemberActive(member),
-      lastPaymentDate: lastPayment ? lastPayment.date : null,
-      lastPaymentAmount: lastPayment ? lastPayment.amount : 0,
-    };
-  });
-}
-
-function getTotalArrears() {
-  if (!isArrearsActive()) return 0;
-  return getAllArrearsStatus()
-    .filter((m) => m.isActive)
-    .reduce((sum, m) => sum + m.totalOwed, 0);
-}
-
-function getMembersWithArrearsCount() {
-  if (!isArrearsActive()) return 0;
-  return getAllArrearsStatus().filter((m) => m.isActive && m.totalOwed > 0)
-    .length;
-}
-
-function getAverageArrears() {
-  if (!isArrearsActive()) return 0;
-  const membersWithArrears = getAllArrearsStatus().filter(
-    (m) => m.isActive && m.totalOwed > 0,
-  );
-  if (membersWithArrears.length === 0) return 0;
-  const total = membersWithArrears.reduce((sum, m) => sum + m.totalOwed, 0);
-  return total / membersWithArrears.length;
-}
-
-function processPaymentWithArrears(memberCode, amount, note = "") {
-  const member = members.find((m) => m.code === memberCode);
-  if (!member) return false;
-
-  const dateTime = getCurrentDateTime();
-  const currentArrears = calculateArrears(memberCode);
-
-  let weeksText = "";
-  let remainingText = "";
-
-  if (isArrearsActive() && isMemberActive(member)) {
-    const weeksCovered = Math.floor(amount / IURAN_PER_MINGGU);
-    if (currentArrears.totalOwed > 0) {
-      weeksText =
-        weeksCovered > 1
-          ? ` (lunas ${weeksCovered} minggu tunggakan)`
-          : weeksCovered === 1
-            ? " (lunas 1 minggu tunggakan)"
-            : "";
-    }
-
-    const remainingOwed = currentArrears.totalOwed - amount;
-    if (remainingOwed > 0) {
-      remainingText = ` Sisa tunggakan: ${formatRupiah(remainingOwed)}`;
-    } else if (remainingOwed < 0) {
-      remainingText = ` (kelebihan ${formatRupiah(Math.abs(remainingOwed))})`;
+  // Cari data transaksi
+  for (const key of oldTransactionKeys) {
+    const data = localStorage.getItem(key);
+    if (data) {
+      try {
+        migratedTransactions = JSON.parse(data);
+        console.log(
+          `✅ Transaksi ditemukan di: ${key} (${migratedTransactions.length} data)`,
+        );
+        break;
+      } catch (e) {}
     }
   }
 
-  payments.push({
-    id: Date.now(),
-    memberCode: memberCode,
-    amount: amount,
-    date: dateTime,
-    note: note,
-  });
+  // Cari data pembayaran
+  for (const key of oldPaymentKeys) {
+    const data = localStorage.getItem(key);
+    if (data) {
+      try {
+        migratedPayments = JSON.parse(data);
+        console.log(
+          `✅ Pembayaran ditemukan di: ${key} (${migratedPayments.length} data)`,
+        );
+        break;
+      } catch (e) {}
+    }
+  }
 
-  transactions.push({
-    id: Date.now() + Math.random(),
-    type: "income",
-    amount: amount,
-    description: `Pembayaran kas dari ${member.name} sebesar ${formatRupiah(amount)}${weeksText}.${remainingText} ${note ? `(${note})` : ""}`,
-    date: dateTime,
-    memberCode: memberCode,
-  });
+  // Proses migrasi
+  if (migratedMembers) {
+    members = migratedMembers.map((m) => ({
+      ...m,
+      isActive:
+        m.isActive !== undefined ? m.isActive : m.division !== "Anggota Pasif",
+    }));
+  } else {
+    members = JSON.parse(JSON.stringify(defaultMembers));
+  }
 
-  saveAll();
+  if (migratedTransactions) {
+    transactions = migratedTransactions;
+  } else {
+    transactions = [];
+  }
+
+  if (migratedPayments) {
+    payments = migratedPayments;
+  } else {
+    payments = [];
+  }
+
+  // Simpan ke storage baru (data lama tetap utuh di storage lamanya)
+  localStorage.setItem("irmanufa_final", JSON.stringify(members));
+  localStorage.setItem("irmanufa_trans_final", JSON.stringify(transactions));
+  localStorage.setItem("irmanufa_pay_final", JSON.stringify(payments));
+
+  console.log("✅ Migrasi selesai! Data lama tetap tersimpan.");
   return true;
 }
 
-// ======================== NOTIFICATION FUNCTIONS ========================
-function showToast(message, type = "success") {
-  const toastContainer = document.getElementById("toastNotification");
-  if (!toastContainer) return;
-  const toast = document.createElement("div");
-  toast.className = `toast ${type}`;
-  let icon = "";
-  if (type === "success") icon = '<i class="fas fa-check-circle"></i>';
-  else if (type === "error") icon = '<i class="fas fa-exclamation-circle"></i>';
-  else icon = '<i class="fas fa-info-circle"></i>';
-  toast.innerHTML = `${icon}<span>${message}</span>`;
-  toastContainer.appendChild(toast);
-  setTimeout(() => {
-    toast.style.animation = "slideOutToast 0.3s ease forwards";
-    setTimeout(() => toast.remove(), 300);
-  }, 3000);
-}
-
-function showConfirm(title, message, onConfirm, onCancel = null) {
-  const modal = document.getElementById("notificationModal");
-  const titleEl = document.getElementById("notificationTitle");
-  const messageEl = document.getElementById("notificationMessage");
-  const iconEl = document.getElementById("notificationIcon");
-  const confirmBtn = document.getElementById("notificationConfirm");
-  const cancelBtn = document.getElementById("notificationCancel");
-
-  titleEl.innerText = title;
-  messageEl.innerText = message;
-  iconEl.innerHTML = '<i class="fas fa-exclamation-triangle"></i>';
-  iconEl.style.background = "#fee2e2";
-  iconEl.querySelector("i").style.color = "#dc2626";
-  modal.classList.add("show");
-
-  const handleConfirm = () => {
-    modal.classList.remove("show");
-    confirmBtn.removeEventListener("click", handleConfirm);
-    cancelBtn.removeEventListener("click", handleCancel);
-    if (onConfirm) onConfirm();
-  };
-  const handleCancel = () => {
-    modal.classList.remove("show");
-    confirmBtn.removeEventListener("click", handleConfirm);
-    cancelBtn.removeEventListener("click", handleCancel);
-    if (onCancel) onCancel();
-  };
-  confirmBtn.addEventListener("click", handleConfirm);
-  cancelBtn.addEventListener("click", handleCancel);
-}
-
-// ======================== HELPER ========================
-function formatRupiah(amount) {
-  return "Rp " + amount.toLocaleString("id-ID");
-}
-
-function getCurrentDateTime() {
-  const now = new Date();
-  return now.toISOString().slice(0, 19).replace("T", " ");
-}
-
-function getTodayDate() {
-  return new Date().toISOString().slice(0, 10);
-}
-
-function getCurrentYearMonth() {
-  const now = new Date();
-  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
-}
-
-// ======================== LOAD & SAVE ========================
 function loadData() {
-  const savedMembers = localStorage.getItem("irmanufa_members");
-  members = savedMembers
-    ? JSON.parse(savedMembers)
-    : JSON.parse(JSON.stringify(defaultMembers));
+  // Coba ambil dari storage VERSI BARU dulu
+  let savedMembers = localStorage.getItem("irmanufa_final");
+  let savedTransactions = localStorage.getItem("irmanufa_trans_final");
+  let savedPayments = localStorage.getItem("irmanufa_pay_final");
 
-  const savedTransactions = localStorage.getItem("irmanufa_transactions");
-  transactions = savedTransactions ? JSON.parse(savedTransactions) : [];
+  if (savedMembers && savedTransactions && savedPayments) {
+    // Data versi baru ada
+    members = JSON.parse(savedMembers);
+    transactions = JSON.parse(savedTransactions);
+    payments = JSON.parse(savedPayments);
+    console.log("📦 Memuat data dari storage baru");
+  } else {
+    // Tidak ada data versi baru, lakukan migrasi
+    migrateOldData();
+    savedMembers = localStorage.getItem("irmanufa_final");
+    savedTransactions = localStorage.getItem("irmanufa_trans_final");
+    savedPayments = localStorage.getItem("irmanufa_pay_final");
+    if (savedMembers) members = JSON.parse(savedMembers);
+    if (savedTransactions) transactions = JSON.parse(savedTransactions);
+    if (savedPayments) payments = JSON.parse(savedPayments);
+  }
 
-  const savedPayments = localStorage.getItem("irmanufa_payments");
-  payments = savedPayments ? JSON.parse(savedPayments) : [];
+  // Pastikan semua anggota punya isActive
+  members.forEach((m) => {
+    if (m.isActive === undefined) m.isActive = m.division !== "Anggota Pasif";
+  });
+
+  console.log(
+    `📊 Data loaded: ${members.length} anggota, ${transactions.length} transaksi, ${payments.length} pembayaran`,
+  );
 }
 
 function saveAll() {
-  localStorage.setItem("irmanufa_members", JSON.stringify(members));
-  localStorage.setItem("irmanufa_transactions", JSON.stringify(transactions));
-  localStorage.setItem("irmanufa_payments", JSON.stringify(payments));
+  localStorage.setItem("irmanufa_final", JSON.stringify(members));
+  localStorage.setItem("irmanufa_trans_final", JSON.stringify(transactions));
+  localStorage.setItem("irmanufa_pay_final", JSON.stringify(payments));
+  console.log("💾 Data saved ke storage");
 }
 
-function resetAllData() {
+function resetAll() {
   members = JSON.parse(JSON.stringify(defaultMembers));
   transactions = [];
   payments = [];
   saveAll();
+  fullRefresh();
+  toast("Semua data direset!", "info");
 }
 
-// ======================== DASHBOARD ========================
+// ======================== HELPER ========================
+function rp(amount) {
+  return "Rp " + (amount || 0).toLocaleString("id-ID");
+}
+function now() {
+  return new Date().toISOString().slice(0, 19).replace("T", " ");
+}
+function today() {
+  return new Date().toISOString().slice(0, 10);
+}
+function isActive(m) {
+  return m && m.isActive === true;
+}
+function isArrearsActive() {
+  return new Date() >= TANGGAL_MULAI;
+}
+
+function getWeekNumber(d) {
+  const date = new Date(d),
+    year = date.getFullYear(),
+    firstJan = new Date(year, 0, 1);
+  return Math.ceil(((date - firstJan) / 86400000 + firstJan.getDay() + 1) / 7);
+}
+
+function getPassedWeeks() {
+  const todayDate = new Date(),
+    weeks = [];
+  let current = new Date(TANGGAL_MULAI);
+  while (current < todayDate) {
+    weeks.push({
+      date: new Date(current),
+      week: getWeekNumber(current),
+      year: current.getFullYear(),
+    });
+    current.setDate(current.getDate() + 7);
+  }
+  return weeks;
+}
+
+function calculateArrears(code) {
+  const member = members.find((m) => m.code === code);
+  if (!member || !isActive(member) || !isArrearsActive())
+    return { total: 0, weeks: 0, paid: true, recommend: IURAN };
+
+  const paidMap = new Map();
+  payments
+    .filter((p) => p.memberCode === code && new Date(p.date) >= TANGGAL_MULAI)
+    .forEach((p) => {
+      const key = `${new Date(p.date).getFullYear()}-W${getWeekNumber(p.date)}`;
+      paidMap.set(key, (paidMap.get(key) || 0) + p.amount);
+    });
+
+  let total = 0,
+    count = 0;
+  getPassedWeeks().forEach((w) => {
+    const paid = paidMap.get(`${w.year}-W${w.week}`) || 0;
+    if (paid < IURAN) {
+      count++;
+      total += IURAN - paid;
+    }
+  });
+  return { total, weeks: count, paid: total === 0, recommend: total + IURAN };
+}
+
+function getAllStatus() {
+  return members.map((m) => ({
+    ...m,
+    ...calculateArrears(m.code),
+    isActive: isActive(m),
+  }));
+}
 function totalIncome() {
   return transactions
     .filter((t) => t.type === "income")
-    .reduce((sum, t) => sum + t.amount, 0);
+    .reduce((s, t) => s + t.amount, 0);
 }
-
 function totalExpense() {
   return transactions
     .filter((t) => t.type === "expense")
-    .reduce((sum, t) => sum + t.amount, 0);
+    .reduce((s, t) => s + t.amount, 0);
 }
-
-function activePayingCount() {
-  const activeMembersCode = members
-    .filter((m) => isMemberActive(m))
-    .map((m) => m.code);
+function totalArrears() {
+  return isArrearsActive()
+    ? getAllStatus()
+        .filter((m) => m.isActive)
+        .reduce((s, m) => s + m.total, 0)
+    : 0;
+}
+function arrearsCount() {
+  return isArrearsActive()
+    ? getAllStatus().filter((m) => m.isActive && m.total > 0).length
+    : 0;
+}
+function avgArrears() {
+  const a = getAllStatus().filter((m) => m.isActive && m.total > 0);
+  return a.length ? a.reduce((s, m) => s + m.total, 0) / a.length : 0;
+}
+function activePayers() {
   return new Set(
     payments
-      .filter((p) => activeMembersCode.includes(p.memberCode))
+      .filter((p) => isActive(members.find((m) => m.code === p.memberCode)))
       .map((p) => p.memberCode),
   ).size;
 }
 
-function getMostCompliant() {
-  if (payments.length === 0) return { name: "-", count: 0 };
-  const countMap = new Map();
-  payments.forEach((p) =>
-    countMap.set(p.memberCode, (countMap.get(p.memberCode) || 0) + 1),
-  );
-  let maxCode = null,
-    maxCount = 0;
-  for (let [code, cnt] of countMap) {
-    if (cnt > maxCount) {
-      maxCount = cnt;
-      maxCode = code;
+// ======================== PROSES PEMBAYARAN ========================
+function processPayment(code, amount, note = "") {
+  if (isProcessingPayment) return false;
+  isProcessingPayment = true;
+
+  try {
+    const member = members.find((m) => m.code === code);
+    if (!member) return false;
+
+    const dt = now();
+    const curr = calculateArrears(code);
+    let txt = "";
+
+    if (isArrearsActive() && isActive(member)) {
+      const remain = curr.total - amount;
+      if (curr.total > 0) {
+        if (remain > 0)
+          txt = ` (sisa tunggakan ${rp(remain)} - ${Math.ceil(remain / IURAN)} minggu)`;
+        else if (remain === 0) txt = ` (LUNAS semua tunggakan!)`;
+        else txt = ` (kelebihan ${rp(Math.abs(remain))})`;
+      }
     }
+
+    payments.push({ id: Date.now(), memberCode: code, amount, date: dt, note });
+    transactions.push({
+      id: Date.now() + Math.random(),
+      type: "income",
+      amount,
+      description: `${member.name} bayar ${rp(amount)}${txt}`,
+      date: dt,
+      memberCode: code,
+    });
+
+    saveAll();
+    console.log(`✅ Pembayaran ${member.name} - Rp${amount} berhasil diproses`);
+
+    return true;
+  } finally {
+    isProcessingPayment = false;
   }
-  const member = members.find((m) => m.code === maxCode);
-  return { name: member ? member.name : "Unknown", count: maxCount };
 }
 
-function getMonthSummary() {
-  const currentYearMonth = getCurrentYearMonth();
-  const monthTransactions = transactions.filter((t) =>
-    t.date.startsWith(currentYearMonth),
-  );
-  const monthIncome = monthTransactions
-    .filter((t) => t.type === "income")
-    .reduce((sum, t) => sum + t.amount, 0);
-  const monthExpense = monthTransactions
-    .filter((t) => t.type === "expense")
-    .reduce((sum, t) => sum + t.amount, 0);
+// ======================== NOTIFIKASI ========================
+function toast(msg, type = "success") {
+  const c = document.getElementById("toastNotification");
+  if (!c) return;
+  const t = document.createElement("div");
+  t.className = `toast ${type}`;
+  t.innerHTML = `${type === "success" ? '<i class="fas fa-check-circle"></i>' : type === "error" ? '<i class="fas fa-exclamation-circle"></i>' : '<i class="fas fa-info-circle"></i>'}<span>${msg}</span>`;
+  c.appendChild(t);
+  setTimeout(() => {
+    t.style.animation = "slideOutToast 0.3s forwards";
+    setTimeout(() => t.remove(), 300);
+  }, 3000);
+}
+
+function confirmDialog(title, msg, onConfirm, onCancel = null) {
+  const modal = document.getElementById("notificationModal");
+  document.getElementById("notificationTitle").innerText = title;
+  document.getElementById("notificationMessage").innerText = msg;
+  modal.classList.add("show");
+  const confirm = () => {
+    modal.classList.remove("show");
+    confirmBtn.removeEventListener("click", confirm);
+    cancelBtn.removeEventListener("click", cancel);
+    if (onConfirm) onConfirm();
+  };
+  const cancel = () => {
+    modal.classList.remove("show");
+    confirmBtn.removeEventListener("click", confirm);
+    cancelBtn.removeEventListener("click", cancel);
+    if (onCancel) onCancel();
+  };
+  const confirmBtn = document.getElementById("notificationConfirm");
+  const cancelBtn = document.getElementById("notificationCancel");
+  confirmBtn.addEventListener("click", confirm);
+  cancelBtn.addEventListener("click", cancel);
+}
+
+// ======================== DASHBOARD ========================
+function getMonthSum() {
+  const ym = new Date().toISOString().slice(0, 7);
+  const mt = transactions.filter((t) => t.date.startsWith(ym));
   return {
-    income: monthIncome,
-    expense: monthExpense,
-    balance: monthIncome - monthExpense,
+    inc: mt
+      .filter((t) => t.type === "income")
+      .reduce((s, t) => s + t.amount, 0),
+    exp: mt
+      .filter((t) => t.type === "expense")
+      .reduce((s, t) => s + t.amount, 0),
   };
 }
-
-function updateMonthSummary() {
-  const summary = getMonthSummary();
-  document.getElementById("monthIncome").innerText = formatRupiah(
-    summary.income,
+function getMostCompliant() {
+  if (!payments.length) return { name: "-", count: 0 };
+  const map = new Map();
+  payments.forEach((p) =>
+    map.set(p.memberCode, (map.get(p.memberCode) || 0) + 1),
   );
-  document.getElementById("monthExpense").innerText = formatRupiah(
-    summary.expense,
-  );
-  document.getElementById("monthBalance").innerText = formatRupiah(
-    summary.balance,
-  );
-}
-
-function updateArrearsSummary() {
-  document.getElementById("totalArrears").innerText =
-    formatRupiah(getTotalArrears());
-  document.getElementById("membersWithArrears").innerText =
-    getMembersWithArrearsCount();
-  document.getElementById("avgArrears").innerText =
-    formatRupiah(getAverageArrears());
+  let max = null,
+    maxC = 0;
+  for (let [c, cnt] of map)
+    if (cnt > maxC) {
+      maxC = cnt;
+      max = c;
+    }
+  const m = members.find((m) => m.code === max);
+  return { name: m ? m.name : "-", count: maxC };
 }
 
 function updateDashboard() {
-  document.getElementById("totalIncome").innerText =
-    formatRupiah(totalIncome());
-  document.getElementById("totalExpense").innerText =
-    formatRupiah(totalExpense());
-  document.getElementById("activeCount").innerText = activePayingCount();
-  const compliant = getMostCompliant();
+  document.getElementById("totalIncome").innerText = rp(totalIncome());
+  document.getElementById("totalExpense").innerText = rp(totalExpense());
+  document.getElementById("activeCount").innerText = activePayers();
+  const top = getMostCompliant();
   document.getElementById("topMemberName").innerHTML =
-    compliant.name.length > 20
-      ? compliant.name.slice(0, 18) + "..."
-      : compliant.name;
-  document.getElementById("topMemberCount").innerText =
-    compliant.count > 0 ? `${compliant.count}x bayar` : "";
-  updateMonthSummary();
-  updateArrearsSummary();
+    top.name.length > 20 ? top.name.slice(0, 18) + "..." : top.name;
+  document.getElementById("topMemberCount").innerText = top.count
+    ? `${top.count}x bayar`
+    : "";
+  const ms = getMonthSum();
+  document.getElementById("monthIncome").innerText = rp(ms.inc);
+  document.getElementById("monthExpense").innerText = rp(ms.exp);
+  document.getElementById("monthBalance").innerText = rp(ms.inc - ms.exp);
+  document.getElementById("totalArrears").innerText = rp(totalArrears());
+  document.getElementById("membersWithArrears").innerText = arrearsCount();
+  document.getElementById("avgArrears").innerText = rp(avgArrears());
+  const weeks = getPassedWeeks().length;
+  document.getElementById("totalWeeks").innerText = weeks + " minggu";
+  const target = weeks * IURAN * members.filter((m) => isActive(m)).length;
+  document.getElementById("targetMonthly").innerText = rp(target);
+  const compliance =
+    target > 0 ? Math.round((totalIncome() / target) * 100) : 0;
+  document.getElementById("complianceRate").innerText = compliance + "%";
+  const payCount = new Map();
+  payments.forEach((p) =>
+    payCount.set(p.memberCode, (payCount.get(p.memberCode) || 0) + 1),
+  );
+  let best = null,
+    bestC = 0;
+  for (let [c, cnt] of payCount)
+    if (cnt > bestC) {
+      bestC = cnt;
+      best = c;
+    }
+  const bestMember = members.find((m) => m.code === best);
+  document.getElementById("bestMember").innerText = bestMember
+    ? bestMember.name
+    : "-";
   updateChart();
 }
 
 function updateChart() {
-  const last7 = [];
+  const data = [];
   for (let i = 6; i >= 0; i--) {
     const d = new Date();
     d.setDate(d.getDate() - i);
-    const dayStr = d.toISOString().slice(0, 10);
-    let inc = transactions
-      .filter((t) => t.type === "income" && t.date.startsWith(dayStr))
-      .reduce((s, t) => s + t.amount, 0);
-    let exp = transactions
-      .filter((t) => t.type === "expense" && t.date.startsWith(dayStr))
-      .reduce((s, t) => s + t.amount, 0);
-    last7.push({ day: dayStr.slice(5), inc, exp });
+    const ds = d.toISOString().slice(0, 10);
+    data.push({
+      day: ds.slice(5),
+      inc: transactions
+        .filter((t) => t.type === "income" && t.date.startsWith(ds))
+        .reduce((s, t) => s + t.amount, 0),
+      exp: transactions
+        .filter((t) => t.type === "expense" && t.date.startsWith(ds))
+        .reduce((s, t) => s + t.amount, 0),
+    });
   }
   const ctx = document.getElementById("trendChart").getContext("2d");
-  if (chartInstance) chartInstance.destroy();
-  chartInstance = new Chart(ctx, {
+  if (chart) chart.destroy();
+  chart = new Chart(ctx, {
     type: "line",
     data: {
-      labels: last7.map((d) => d.day),
+      labels: data.map((d) => d.day),
       datasets: [
         {
           label: "Pemasukan",
-          data: last7.map((d) => d.inc),
+          data: data.map((d) => d.inc),
           borderColor: "#16a34a",
           backgroundColor: "rgba(22,163,74,0.1)",
           tension: 0.3,
           fill: true,
           pointRadius: 4,
-          pointHoverRadius: 6,
         },
         {
           label: "Pengeluaran",
-          data: last7.map((d) => d.exp),
+          data: data.map((d) => d.exp),
           borderColor: "#dc2626",
           backgroundColor: "rgba(220,38,38,0.1)",
           tension: 0.3,
           fill: true,
           pointRadius: 4,
-          pointHoverRadius: 6,
         },
       ],
     },
@@ -1089,32 +1173,19 @@ function updateChart() {
       responsive: true,
       maintainAspectRatio: true,
       plugins: {
-        legend: { position: "top", labels: { font: { size: 12 } } },
+        legend: { position: "top" },
         tooltip: {
-          callbacks: {
-            label: function (context) {
-              return context.dataset.label + ": " + formatRupiah(context.raw);
-            },
-          },
+          callbacks: { label: (ctx) => ctx.dataset.label + ": " + rp(ctx.raw) },
         },
       },
       scales: {
-        y: {
-          ticks: {
-            callback: function (value) {
-              return "Rp " + value.toLocaleString("id-ID");
-            },
-          },
-        },
+        y: { ticks: { callback: (v) => "Rp " + v.toLocaleString("id-ID") } },
       },
     },
   });
-  window.addEventListener("resize", () => {
-    if (chartInstance) chartInstance.resize();
-  });
 }
 
-// ======================== BAYAR KAS ========================
+// ======================== RENDER MEMBER LIST ========================
 function renderMemberList() {
   const search =
     document.getElementById("searchInput")?.value.toLowerCase() || "";
@@ -1123,320 +1194,275 @@ function renderMemberList() {
     (m) =>
       (m.name.toLowerCase().includes(search) ||
         m.code.toLowerCase().includes(search) ||
-        m.division.toLowerCase().includes(search)) &&
-      (division === "" || m.division === division),
+        (m.division || "").toLowerCase().includes(search)) &&
+      (!division || m.division === division),
   );
   const container = document.getElementById("memberList");
   if (!container) return;
-  if (filtered.length === 0) {
+  if (!filtered.length) {
     container.innerHTML =
-      '<div style="text-align:center;padding:40px;color:#94a3b8;">Tidak ada anggota</div>';
+      '<div style="text-align:center;padding:40px">Tidak ada anggota</div>';
     return;
   }
-
-  const isActive = isArrearsActive();
+  const active = isArrearsActive();
   container.innerHTML = filtered
     .map((m) => {
-      const isActiveMember = isMemberActive(m);
-      const arrears = calculateArrears(m.code);
-      const hasArrears = isActive && isActiveMember && arrears.totalOwed > 0;
-
-      let arrearsText = "";
-      let statusInfo = "";
-
-      if (!isActiveMember) {
-        arrearsText =
-          '<span style="background:#9ca3af; color:white; padding:4px 10px; border-radius:20px; font-size:11px;"><i class="fas fa-bed"></i> Pasif</span>';
-        statusInfo = `<small style="color:#6b7280;"><i class="fas fa-info-circle"></i> Anggota pasif - tidak dihitung tunggakan</small>`;
-      } else if (!isActive) {
-        arrearsText =
-          '<span style="background:#dbeafe; color:#2563eb; padding:4px 10px; border-radius:20px; font-size:11px;"><i class="fas fa-hourglass-half"></i> Tenggang</span>';
-        statusInfo = `<small style="color:#2563eb;"><i class="fas fa-hourglass-half"></i> Masa tenggang</small>`;
-      } else if (hasArrears) {
-        arrearsText = `<span style="background:#fee2e2; color:#dc2626; padding:4px 10px; border-radius:20px; font-size:11px;"><i class="fas fa-exclamation-triangle"></i> Tunggak ${formatRupiah(arrears.totalOwed)}</span>`;
-        statusInfo = `<small style="color:#dc2626;"><i class="fas fa-clock"></i> Rekomendasi bayar: ${formatRupiah(arrears.recommendedPayment)} (tunggakan + minggu ini)</small>`;
+      const activeMem = isActive(m),
+        ar = calculateArrears(m.code),
+        has = active && activeMem && ar.total > 0;
+      let badge = "",
+        info = "";
+      if (!activeMem) {
+        badge =
+          '<span style="background:#9ca3af;color:white;padding:4px 10px;border-radius:20px;font-size:11px"><i class="fas fa-bed"></i> Pasif</span>';
+        info =
+          '<small style="color:#6b7280">Anggota pasif - tidak dihitung tunggakan</small>';
+      } else if (!active) {
+        badge =
+          '<span style="background:#dbeafe;color:#2563eb;padding:4px 10px;border-radius:20px;font-size:11px"><i class="fas fa-hourglass-half"></i> Tenggang</span>';
+        info = '<small style="color:#2563eb">Masa tenggang</small>';
+      } else if (has) {
+        badge = `<span style="background:#fee2e2;color:#dc2626;padding:4px 10px;border-radius:20px;font-size:11px"><i class="fas fa-exclamation-triangle"></i> Tunggak ${rp(ar.total)} (${ar.weeks} minggu)</span>`;
+        info = `<small style="color:#dc2626">Rekomendasi: ${rp(ar.recommend)} (tunggakan + minggu ini)</small>`;
       } else {
-        arrearsText =
-          '<span style="background:#dcfce7; color:#16a34a; padding:4px 10px; border-radius:20px; font-size:11px;"><i class="fas fa-check-circle"></i> Lunas</span>';
-        statusInfo = `<small style="color:#16a34a;"><i class="fas fa-check"></i> Sudah lunas</small>`;
+        badge =
+          '<span style="background:#dcfce7;color:#16a34a;padding:4px 10px;border-radius:20px;font-size:11px"><i class="fas fa-check-circle"></i> Lunas</span>';
+        info = '<small style="color:#16a34a">Sudah lunas</small>';
       }
-
-      return `
-    <div class="member-item">
-      <div class="member-info" style="flex:1;">
-        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:6px;">
-          <strong>${m.name}</strong> <span style="color:#2563eb;">(${m.code})</span> ${arrearsText}
-        </div>
-        <small>${m.division} - ${m.role || "Anggota"}</small><br>
-        ${statusInfo}
-      </div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        ${isActiveMember ? `<button class="btn-pay" data-code="${m.code}" data-amount="2000"><i class="fas fa-money-bill-wave"></i> Rp2.000</button>` : ""}
-        ${isActiveMember ? `<button class="btn-pay-custom" data-code="${m.code}"><i class="fas fa-pen"></i> Lain</button>` : ""}
-        ${hasArrears ? `<button class="btn-pay-arrears" data-code="${m.code}" data-amount="${arrears.recommendedPayment}"><i class="fas fa-forward"></i> Bayar Semua</button>` : ""}
-        ${!isActiveMember ? `<button class="btn-activate" data-code="${m.code}"><i class="fas fa-play-circle"></i> Aktifkan</button>` : ""}
-      </div>
-    </div>`;
+      return `<div class="member-item" data-member-code="${m.code}"><div class="member-info" style="flex:1"><div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px"><strong>${m.name}</strong> <span style="color:#2563eb">(${m.code})</span> ${badge}</div><small>${m.division || "Divisi"} - ${m.role || "Anggota"}</small><br>${info}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${activeMem ? `<button class="btn-pay" data-code="${m.code}" data-amount="2000">Rp2.000</button><button class="btn-pay-custom" data-code="${m.code}">Lain</button>` : ""}${has ? `<button class="btn-pay-arrears" data-code="${m.code}" data-amount="${ar.recommend}">Bayar Semua</button>` : ""}${!activeMem ? `<button class="btn-activate" data-code="${m.code}">Aktifkan</button>` : `<button class="btn-deactivate" data-code="${m.code}">Nonaktifkan</button>`}</div></div>`;
     })
     .join("");
 
-  document.querySelectorAll(".btn-pay").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const amount = parseInt(btn.dataset.amount);
-      const member = members.find((m) => m.code === btn.dataset.code);
-      if (member)
-        showConfirm(
-          "Konfirmasi",
-          `Bayar ${formatRupiah(amount)} untuk ${member.name}?`,
-          () => {
-            processPaymentWithArrears(btn.dataset.code, amount, "");
-            renderMemberList();
-            updateDashboard();
-            renderTransactions();
-            showToast(
-              `${member.name} berhasil bayar ${formatRupiah(amount)}!`,
-              "success",
-            );
-          },
-        );
-    }),
-  );
-
-  document
-    .querySelectorAll(".btn-pay-custom")
-    .forEach((btn) =>
-      btn.addEventListener("click", () =>
-        openCustomPaymentModal(btn.dataset.code),
-      ),
-    );
-
-  document.querySelectorAll(".btn-pay-arrears").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const amount = parseInt(btn.dataset.amount);
-      const member = members.find((m) => m.code === btn.dataset.code);
-      if (member)
-        showConfirm(
-          "Bayar Tunggakan",
-          `Bayar lunas tunggakan ${member.name} sebesar ${formatRupiah(amount)}?`,
-          () => {
-            processPaymentWithArrears(
-              btn.dataset.code,
-              amount,
-              "Lunas tunggakan",
-            );
-            renderMemberList();
-            updateDashboard();
-            renderTransactions();
-            showToast(`${member.name} lunas!`, "success");
-          },
-        );
-    }),
-  );
-
-  document.querySelectorAll(".btn-activate").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const member = members.find((m) => m.code === btn.dataset.code);
-      if (member) {
-        showConfirm(
-          "Aktifkan Anggota",
-          `Aktifkan ${member.name} sebagai anggota aktif?`,
-          () => {
-            member.division = "Divisi Aktif";
-            member.role = "Anggota Aktif";
-            saveAll();
-            renderMemberList();
-            renderMembersCrud();
-            updateDashboard();
-            showToast(`${member.name} telah diaktifkan!`, "success");
-          },
-        );
-      }
-    }),
-  );
+  // Hapus semua event listener lama dengan cara clone & replace? Tidak, kita re-attach
+  attachMemberListEvents();
 }
 
-function openCustomPaymentModal(memberCode) {
-  selectedMemberForPayment = memberCode;
-  const member = members.find((m) => m.code === memberCode);
-  const arrears = calculateArrears(memberCode);
-  const isActive = isArrearsActive();
-  const isActiveMember = isMemberActive(member);
+function attachMemberListEvents() {
+  // Tombol bayar 2000
+  document.querySelectorAll(".btn-pay").forEach((b) => {
+    b.removeEventListener("click", handlePayClick);
+    b.addEventListener("click", handlePayClick);
+  });
 
-  document.getElementById("customPaymentModal").style.display = "flex";
-  document.getElementById("customAmount").value = "";
-  document.getElementById("paymentNote").value = "";
-  const modalDesc = document.getElementById("paymentModalDesc");
-  if (modalDesc) {
-    if (!isActiveMember) {
-      modalDesc.innerHTML = `<div style="background:#e5e7eb; padding:10px; border-radius:12px; margin-bottom:15px;"><i class="fas fa-bed" style="color:#6b7280"></i> <strong>Anggota Pasif</strong><br><small>Anggota pasif tidak dihitung tunggakan</small></div>`;
-      modalDesc.style.display = "block";
-    } else if (!isActive) {
-      modalDesc.innerHTML = `<div style="background:#dbeafe; padding:10px; border-radius:12px; margin-bottom:15px;"><i class="fas fa-hourglass-half" style="color:#2563eb"></i> <strong>Masa Tenggang</strong><br><small>Tunggakan akan mulai berlaku nanti</small></div>`;
-      modalDesc.style.display = "block";
-    } else if (arrears.totalOwed > 0) {
-      modalDesc.innerHTML = `<div style="background:#fee2e2; padding:10px; border-radius:12px; margin-bottom:15px;"><i class="fas fa-exclamation-triangle" style="color:#dc2626"></i> <strong>Tunggakan ${formatRupiah(arrears.totalOwed)} (${arrears.weeksCount} minggu)</strong><br><small>Rekomendasi bayar: ${formatRupiah(arrears.recommendedPayment)}</small></div>`;
-      modalDesc.style.display = "block";
-    } else {
-      modalDesc.style.display = "none";
-    }
-  }
-}
+  // Tombol bayar custom
+  document.querySelectorAll(".btn-pay-custom").forEach((b) => {
+    b.removeEventListener("click", handleCustomClick);
+    b.addEventListener("click", handleCustomClick);
+  });
 
-function closeCustomPaymentModal() {
-  document.getElementById("customPaymentModal").style.display = "none";
-  selectedMemberForPayment = null;
-}
+  // Tombol bayar semua tunggakan
+  document.querySelectorAll(".btn-pay-arrears").forEach((b) => {
+    b.removeEventListener("click", handleArrearsClick);
+    b.addEventListener("click", handleArrearsClick);
+  });
 
-function processCustomPayment() {
-  if (!selectedMemberForPayment) return;
-  const customAmount = document.getElementById("customAmount").value;
-  const paymentNote = document.getElementById("paymentNote").value;
-  let amount = null;
-  if (
-    customAmount &&
-    !isNaN(parseInt(customAmount)) &&
-    parseInt(customAmount) > 0
-  )
-    amount = parseInt(customAmount);
-  if (!amount) {
-    showToast("Masukkan nominal valid!", "error");
-    return;
-  }
-  const member = members.find((m) => m.code === selectedMemberForPayment);
-  if (!member) return;
-  processPaymentWithArrears(selectedMemberForPayment, amount, paymentNote);
-  showToast(
-    `${member.name} berhasil bayar ${formatRupiah(amount)}!`,
-    "success",
-  );
-  closeCustomPaymentModal();
-  renderMemberList();
-  updateDashboard();
-  renderTransactions();
-}
+  // Tombol aktifkan
+  document.querySelectorAll(".btn-activate").forEach((b) => {
+    b.removeEventListener("click", handleActivateClick);
+    b.addEventListener("click", handleActivateClick);
+  });
 
-// ======================== PENGELUARAN ========================
-function setupExpenseForm() {
-  const form = document.getElementById("expenseForm");
-  if (!form) return;
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const desc = document.getElementById("expenseDesc").value;
-    const amount = parseInt(document.getElementById("expenseAmount").value);
-    const recipient = document.getElementById("expenseRecipient").value || "-";
-    if (!desc || amount <= 0) {
-      showToast("Isi keterangan dan nominal!", "error");
-      return;
-    }
-    transactions.push({
-      id: Date.now() + Math.random(),
-      type: "expense",
-      amount,
-      description: `${desc} (Penerima: ${recipient})`,
-      date: getCurrentDateTime(),
-    });
-    saveAll();
-    showToast(`Pengeluaran ${formatRupiah(amount)} dicatat!`, "success");
-    form.reset();
-    updateDashboard();
-    renderTransactions();
+  // Tombol nonaktifkan
+  document.querySelectorAll(".btn-deactivate").forEach((b) => {
+    b.removeEventListener("click", handleDeactivateClick);
+    b.addEventListener("click", handleDeactivateClick);
   });
 }
 
-// ======================== CRUD ANGGOTA ========================
-function renderMembersCrud() {
-  const container = document.getElementById("membersList");
-  if (!container) return;
-  if (members.length === 0) {
-    container.innerHTML =
-      '<div style="text-align:center;padding:40px;">Belum ada anggota</div>';
+function handlePayClick(e) {
+  e.stopPropagation();
+  const btn = e.currentTarget;
+  const amt = parseInt(btn.dataset.amount);
+  const code = btn.dataset.code;
+  const member = members.find((x) => x.code === code);
+  if (member) {
+    confirmDialog(
+      "Konfirmasi",
+      `Bayar ${rp(amt)} untuk ${member.name}?`,
+      () => {
+        processPayment(code, amt, "");
+        fullRefresh();
+        toast(`${member.name} berhasil bayar ${rp(amt)}!`);
+      },
+    );
+  }
+}
+
+function handleCustomClick(e) {
+  e.stopPropagation();
+  const btn = e.currentTarget;
+  openPaymentModal(btn.dataset.code);
+}
+
+function handleArrearsClick(e) {
+  e.stopPropagation();
+  const btn = e.currentTarget;
+  const amt = parseInt(btn.dataset.amount);
+  const code = btn.dataset.code;
+  const member = members.find((x) => x.code === code);
+  if (member) {
+    confirmDialog(
+      "Bayar Tunggakan",
+      `Bayar lunas ${member.name} sebesar ${rp(amt)}?`,
+      () => {
+        processPayment(code, amt, "Lunas tunggakan");
+        fullRefresh();
+        toast(`${member.name} lunas!`);
+      },
+    );
+  }
+}
+
+function handleActivateClick(e) {
+  e.stopPropagation();
+  const btn = e.currentTarget;
+  const code = btn.dataset.code;
+  const member = members.find((x) => x.code === code);
+  if (member) {
+    confirmDialog("Aktifkan", `Aktifkan ${member.name}?`, () => {
+      member.isActive = true;
+      member.division = "Divisi Aktif";
+      member.role = "Anggota Aktif";
+      saveAll();
+      fullRefresh();
+      toast(`${member.name} diaktifkan!`);
+    });
+  }
+}
+
+function handleDeactivateClick(e) {
+  e.stopPropagation();
+  const btn = e.currentTarget;
+  const code = btn.dataset.code;
+  const member = members.find((x) => x.code === code);
+  if (member) {
+    confirmDialog("Nonaktifkan", `Nonaktifkan ${member.name}?`, () => {
+      member.isActive = false;
+      member.division = "Anggota Pasif";
+      member.role = "Anggota Pasif";
+      saveAll();
+      fullRefresh();
+      toast(`${member.name} dinonaktifkan!`);
+    });
+  }
+}
+
+function openPaymentModal(code) {
+  selectedMember = code;
+  const mem = members.find((x) => x.code === code),
+    ar = calculateArrears(code),
+    active = isArrearsActive(),
+    activeMem = isActive(mem);
+  document.getElementById("customPaymentModal").style.display = "flex";
+  document.getElementById("customAmount").value = "";
+  document.getElementById("paymentNote").value = "";
+  const desc = document.getElementById("paymentModalDesc");
+  if (desc) {
+    if (!activeMem)
+      desc.innerHTML = `<div style="background:#e5e7eb;padding:10px;border-radius:12px"><i class="fas fa-bed"></i> Anggota Pasif</div>`;
+    else if (!active)
+      desc.innerHTML = `<div style="background:#dbeafe;padding:10px;border-radius:12px"><i class="fas fa-hourglass-half"></i> Masa Tenggang</div>`;
+    else if (ar.total > 0)
+      desc.innerHTML = `<div style="background:#fee2e2;padding:10px;border-radius:12px"><i class="fas fa-exclamation-triangle"></i> Tunggakan ${rp(ar.total)} (${ar.weeks} minggu)<br><small>Rekomendasi: ${rp(ar.recommend)}</small></div>`;
+    else desc.innerHTML = "";
+    desc.style.display = activeMem
+      ? ar.total > 0 || !active
+        ? "block"
+        : "none"
+      : "block";
+  }
+}
+
+function closePaymentModal() {
+  document.getElementById("customPaymentModal").style.display = "none";
+  selectedMember = null;
+}
+function processCustomPayment() {
+  if (!selectedMember) return;
+  const amt = parseInt(document.getElementById("customAmount").value);
+  if (!amt || isNaN(amt) || amt <= 0) {
+    toast("Masukkan nominal valid!", "error");
     return;
   }
-  const membersWithArrears = getAllArrearsStatus();
-  const isActive = isArrearsActive();
+  const mem = members.find((x) => x.code === selectedMember);
+  if (mem) {
+    processPayment(
+      selectedMember,
+      amt,
+      document.getElementById("paymentNote").value,
+    );
+    closePaymentModal();
+    fullRefresh();
+    toast(`${mem.name} berhasil bayar ${rp(amt)}!`);
+  }
+}
 
-  container.innerHTML = membersWithArrears
+// ======================== CRUD ========================
+function renderMembersCrud() {
+  const c = document.getElementById("membersList");
+  if (!c) return;
+  if (!members.length) {
+    c.innerHTML =
+      '<div style="text-align:center;padding:40px">Belum ada anggota</div>';
+    return;
+  }
+  const stats = getAllStatus(),
+    active = isArrearsActive();
+  c.innerHTML = stats
     .map(
-      (m) => `
-    <div class="crud-item">
-      <div style="flex:1;">
-        <strong>${m.name}</strong><br>
-        <small style="color:#2563eb;">${m.code}</small><br>
-        <small>${m.division} - ${m.role || "Anggota"}</small>
-        ${!m.isActive ? '<br><small style="color:#6b7280;"><i class="fas fa-bed"></i> Anggota Pasif - Tidak ada tunggakan</small>' : !isActive ? '<br><small style="color:#2563eb;"><i class="fas fa-hourglass-half"></i> Masa Tenggang</small>' : !m.isFullyPaid ? `<br><small style="color:#dc2626;"><i class="fas fa-exclamation-triangle"></i> Tunggak: ${formatRupiah(m.totalOwed)} (${m.weeksOwedCount} minggu)</small>` : '<br><small style="color:#16a34a;"><i class="fas fa-check"></i> Lunas</small>'}
-      </div>
-      <div>
-        <button class="btn-edit" data-code="${m.code}"><i class="fas fa-edit"></i> Edit</button>
-        <button class="btn-delete" data-code="${m.code}"><i class="fas fa-trash"></i> Hapus</button>
-        ${!m.isActive ? `<button class="btn-activate-crud" data-code="${m.code}" style="background:#10b981; color:white; border:none; padding:8px 16px; border-radius:30px; margin-left:8px;"><i class="fas fa-play-circle"></i> Aktifkan</button>` : `<button class="btn-deactivate" data-code="${m.code}" style="background:#f59e0b; color:white; border:none; padding:8px 16px; border-radius:30px; margin-left:8px;"><i class="fas fa-bed"></i> Nonaktifkan</button>`}
-      </div>
-    </div>
-  `,
+      (m) =>
+        `<div class="crud-item" data-member-code="${m.code}"><div><strong>${m.name}</strong><br><small style="color:#2563eb">${m.code}</small><br><small>${m.division || "Divisi"} - ${m.role || "Anggota"}</small>${!m.isActive ? '<br><small style="color:#6b7280"><i class="fas fa-bed"></i> Anggota Pasif</small>' : !active ? '<br><small style="color:#2563eb"><i class="fas fa-hourglass-half"></i> Masa Tenggang</small>' : !m.paid ? `<br><small style="color:#dc2626"><i class="fas fa-exclamation-triangle"></i> Tunggak: ${rp(m.total)} (${m.weeks} minggu)</small>` : '<br><small style="color:#16a34a"><i class="fas fa-check"></i> Lunas</small>'}</div><div><button class="btn-edit" data-code="${m.code}">Edit</button><button class="btn-delete" data-code="${m.code}">Hapus</button>${!m.isActive ? `<button class="btn-activate-crud" data-code="${m.code}">Aktifkan</button>` : `<button class="btn-deactivate-crud" data-code="${m.code}">Nonaktifkan</button>`}</div></div>`,
     )
     .join("");
 
   document
     .querySelectorAll(".btn-edit")
-    .forEach((btn) =>
-      btn.addEventListener("click", () => openEditModal(btn.dataset.code)),
+    .forEach((b) =>
+      b.addEventListener("click", () => openEditModal(b.dataset.code)),
     );
   document
     .querySelectorAll(".btn-delete")
-    .forEach((btn) =>
-      btn.addEventListener("click", () => deleteMember(btn.dataset.code)),
+    .forEach((b) =>
+      b.addEventListener("click", () => deleteMember(b.dataset.code)),
     );
-  document.querySelectorAll(".btn-activate-crud").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const member = members.find((m) => m.code === btn.dataset.code);
-      if (member) {
-        showConfirm(
-          "Aktifkan Anggota",
-          `Aktifkan ${member.name} sebagai anggota aktif?`,
-          () => {
-            member.division = "Divisi Aktif";
-            member.role = "Anggota Aktif";
-            saveAll();
-            renderMembersCrud();
-            renderMemberList();
-            updateDashboard();
-            showToast(`${member.name} telah diaktifkan!`, "success");
-          },
-        );
-      }
+  document.querySelectorAll(".btn-activate-crud").forEach((b) =>
+    b.addEventListener("click", () => {
+      const mem = members.find((x) => x.code === b.dataset.code);
+      if (mem)
+        confirmDialog("Aktifkan", `Aktifkan ${mem.name}?`, () => {
+          mem.isActive = true;
+          mem.division = "Divisi Aktif";
+          mem.role = "Anggota Aktif";
+          saveAll();
+          fullRefresh();
+          toast(`${mem.name} diaktifkan!`);
+        });
     }),
   );
-  document.querySelectorAll(".btn-deactivate").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const member = members.find((m) => m.code === btn.dataset.code);
-      if (member) {
-        showConfirm(
-          "Nonaktifkan Anggota",
-          `Nonaktifkan ${member.name} menjadi anggota pasif?`,
-          () => {
-            member.division = "Anggota Pasif";
-            member.role = "Anggota Pasif";
-            saveAll();
-            renderMembersCrud();
-            renderMemberList();
-            updateDashboard();
-            showToast(`${member.name} telah dinonaktifkan!`, "success");
-          },
-        );
-      }
+  document.querySelectorAll(".btn-deactivate-crud").forEach((b) =>
+    b.addEventListener("click", () => {
+      const mem = members.find((x) => x.code === b.dataset.code);
+      if (mem)
+        confirmDialog("Nonaktifkan", `Nonaktifkan ${mem.name}?`, () => {
+          mem.isActive = false;
+          mem.division = "Anggota Pasif";
+          mem.role = "Anggota Pasif";
+          saveAll();
+          fullRefresh();
+          toast(`${mem.name} dinonaktifkan!`);
+        });
     }),
   );
 }
 
-function generateNewCode() {
-  let maxNum = 0;
+function generateCode() {
+  let max = 0;
   members.forEach((m) => {
-    const parts = m.code.split(".");
-    const num = parseInt(parts[2]);
-    if (num > maxNum) maxNum = num;
+    const n = parseInt(m.code.split(".")[2]);
+    if (n > max) max = n;
   });
-  return `26.08.${String(maxNum + 1).padStart(3, "0")}`;
+  return `26.08.${String(max + 1).padStart(3, "0")}`;
 }
-
 function openAddModal() {
   document.getElementById("modalTitle").innerText = "Tambah Anggota";
   document.getElementById("editCode").value = "";
@@ -1446,675 +1472,740 @@ function openAddModal() {
   document.getElementById("memberRole").value = "";
   document.getElementById("memberModal").style.display = "flex";
 }
-
 function openEditModal(code) {
-  const member = members.find((m) => m.code === code);
-  if (!member) return;
-  document.getElementById("modalTitle").innerText = "Edit Anggota";
-  document.getElementById("editCode").value = member.code;
-  document.getElementById("memberName").value = member.name;
-  document.getElementById("memberGender").value = member.gender;
-  document.getElementById("memberDivision").value = member.division;
-  document.getElementById("memberRole").value = member.role || "";
-  document.getElementById("memberModal").style.display = "flex";
+  const m = members.find((x) => x.code === code);
+  if (m) {
+    document.getElementById("modalTitle").innerText = "Edit Anggota";
+    document.getElementById("editCode").value = m.code;
+    document.getElementById("memberName").value = m.name;
+    document.getElementById("memberGender").value = m.gender;
+    document.getElementById("memberDivision").value = m.division;
+    document.getElementById("memberRole").value = m.role || "";
+    document.getElementById("memberModal").style.display = "flex";
+  }
 }
-
 function deleteMember(code) {
-  showConfirm("Hapus Anggota", "Yakin ingin menghapus anggota ini?", () => {
+  confirmDialog("Hapus Anggota", "Yakin ingin menghapus anggota ini?", () => {
     members = members.filter((m) => m.code !== code);
     saveAll();
-    renderMembersCrud();
-    renderMemberList();
-    updateDashboard();
-    showToast("Anggota dihapus!", "success");
+    fullRefresh();
+    toast("Anggota dihapus!");
   });
 }
-
 function setupMemberForm() {
-  const form = document.getElementById("memberForm");
-  form.addEventListener("submit", (e) => {
+  document.getElementById("memberForm").addEventListener("submit", (e) => {
     e.preventDefault();
-    const editCode = document.getElementById("editCode").value;
-    const name = document.getElementById("memberName").value;
-    const gender = document.getElementById("memberGender").value;
-    const division = document.getElementById("memberDivision").value;
-    const role = document.getElementById("memberRole").value;
-    if (!name || !division) {
-      showToast("Nama dan Divisi wajib!", "error");
+    const code = document.getElementById("editCode").value,
+      name = document.getElementById("memberName").value,
+      gender = document.getElementById("memberGender").value,
+      div = document.getElementById("memberDivision").value,
+      role = document.getElementById("memberRole").value;
+    if (!name || !div) {
+      toast("Nama dan Divisi wajib!", "error");
       return;
     }
-    if (editCode) {
-      const idx = members.findIndex((m) => m.code === editCode);
+    if (code) {
+      const idx = members.findIndex((m) => m.code === code);
       if (idx !== -1)
         members[idx] = {
           ...members[idx],
           name,
           gender,
-          division,
+          division: div,
           role: role || "Anggota",
         };
-    } else {
+    } else
       members.push({
-        code: generateNewCode(),
+        code: generateCode(),
         name,
         gender,
-        division,
+        division: div,
         role: role || "Anggota",
+        isActive: div !== "Anggota Pasif",
       });
-    }
     saveAll();
     document.getElementById("memberModal").style.display = "none";
-    renderMembersCrud();
-    renderMemberList();
-    updateDashboard();
-    showToast(
-      editCode ? "Anggota diupdate!" : "Anggota ditambahkan!",
-      "success",
-    );
+    fullRefresh();
+    toast(code ? "Anggota diupdate!" : "Anggota ditambahkan!");
   });
 }
 
 // ======================== TRANSAKSI ========================
 function renderTransactions() {
-  const container = document.getElementById("transactionsList");
-  if (!container) return;
-  if (transactions.length === 0) {
-    container.innerHTML =
-      '<div style="text-align:center;padding:40px;">Belum ada transaksi</div>';
+  let filtered = [...transactions];
+  if (currentFilter.start)
+    filtered = filtered.filter((t) => t.date >= currentFilter.start);
+  if (currentFilter.end)
+    filtered = filtered.filter(
+      (t) => t.date <= currentFilter.end + " 23:59:59",
+    );
+  switch (currentFilter.sort) {
+    case "date-asc":
+      filtered.sort((a, b) => new Date(a.date) - new Date(b.date));
+      break;
+    case "amount-desc":
+      filtered.sort((a, b) => b.amount - a.amount);
+      break;
+    case "amount-asc":
+      filtered.sort((a, b) => a.amount - b.amount);
+      break;
+    default:
+      filtered.sort((a, b) => new Date(b.date) - new Date(a.date));
+  }
+  const c = document.getElementById("transactionsList");
+  if (!c) return;
+  if (!filtered.length) {
+    c.innerHTML =
+      '<div style="text-align:center;padding:40px">Tidak ada transaksi</div>';
     return;
   }
-  container.innerHTML = [...transactions]
-    .reverse()
+  c.innerHTML = filtered
     .map(
-      (t) => `
-    <div class="transaction-item" style="border-left-color: ${t.type === "income" ? "#16a34a" : "#dc2626"}">
-      <div><strong>${t.type === "income" ? "💰 PEMASUKAN" : "📤 PENGELUARAN"}</strong><br><small>${t.description}</small><br><small>${t.date}</small></div>
-      <div><div style="font-weight:700; color:${t.type === "income" ? "#16a34a" : "#dc2626"}">${t.type === "income" ? "+" : "-"} ${formatRupiah(t.amount)}</div><button class="delete-transaction-btn" data-id="${t.id}"><i class="fas fa-trash"></i> Hapus</button></div>
-    </div>
-  `,
+      (t) =>
+        `<div class="transaction-item" style="border-left-color:${t.type === "income" ? "#16a34a" : "#dc2626"}"><div><strong style="color:${t.type === "income" ? "#16a34a" : "#dc2626"}">${t.type === "income" ? "💰 PEMASUKAN" : "📤 PENGELUARAN"}</strong><br><small>${t.description}</small><br><small>${t.date}</small></div><div><div style="font-weight:700;color:${t.type === "income" ? "#16a34a" : "#dc2626"}">${t.type === "income" ? "+" : "-"} ${rp(t.amount)}</div><button class="delete-transaction-btn" data-id="${t.id}"><i class="fas fa-trash"></i> Hapus</button></div></div>`,
     )
     .join("");
   document
     .querySelectorAll(".delete-transaction-btn")
-    .forEach((btn) =>
-      btn.addEventListener("click", () =>
-        deleteTransaction(parseFloat(btn.dataset.id)),
+    .forEach((b) =>
+      b.addEventListener("click", () =>
+        deleteTransaction(parseFloat(b.dataset.id)),
       ),
     );
 }
 
 function deleteTransaction(id) {
-  showConfirm("Hapus Transaksi", "Yakin ingin menghapus transaksi ini?", () => {
-    const deletedTrans = transactions.find((t) => t.id === id);
-    transactions = transactions.filter((t) => t.id !== id);
-    if (
-      deletedTrans &&
-      deletedTrans.type === "income" &&
-      deletedTrans.memberCode
-    ) {
-      payments = payments.filter(
-        (p) =>
-          !(
-            p.memberCode === deletedTrans.memberCode &&
-            p.date === deletedTrans.date &&
-            p.amount === deletedTrans.amount
-          ),
-      );
-    }
-    saveAll();
+  confirmDialog(
+    "Hapus Transaksi",
+    "Yakin ingin menghapus transaksi ini?",
+    () => {
+      const del = transactions.find((t) => t.id === id);
+      transactions = transactions.filter((t) => t.id !== id);
+      if (del?.type === "income" && del?.memberCode)
+        payments = payments.filter(
+          (p) =>
+            !(
+              p.memberCode === del.memberCode &&
+              p.date === del.date &&
+              p.amount === del.amount
+            ),
+        );
+      saveAll();
+      fullRefresh();
+      toast("Transaksi dihapus!");
+    },
+  );
+}
+
+function setupTransactionFilters() {
+  document
+    .getElementById("sortTransaction")
+    ?.addEventListener("change", (e) => {
+      currentFilter.sort = e.target.value;
+      renderTransactions();
+    });
+  document.getElementById("applyFilterBtn")?.addEventListener("click", () => {
+    currentFilter.start = document.getElementById("filterStartDate").value;
+    currentFilter.end = document.getElementById("filterEndDate").value;
     renderTransactions();
-    updateDashboard();
-    renderMemberList();
-    showToast("Transaksi dihapus!", "success");
+    toast("Filter diterapkan!");
+  });
+  document.getElementById("resetFilterBtn")?.addEventListener("click", () => {
+    currentFilter = { start: null, end: null, sort: "date-desc" };
+    document.getElementById("filterStartDate").value = "";
+    document.getElementById("filterEndDate").value = "";
+    document.getElementById("sortTransaction").value = "date-desc";
+    renderTransactions();
+    toast("Filter direset!");
+  });
+}
+
+// ======================== PENGELUARAN ========================
+function setupExpenseForm() {
+  document.getElementById("expenseForm")?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const desc = document.getElementById("expenseDesc").value,
+      amt = parseInt(document.getElementById("expenseAmount").value),
+      rec = document.getElementById("expenseRecipient").value || "-";
+    if (!desc || amt <= 0) {
+      toast("Isi keterangan dan nominal!", "error");
+      return;
+    }
+    transactions.push({
+      id: Date.now() + Math.random(),
+      type: "expense",
+      amount: amt,
+      description: `${desc} (Penerima: ${rec})`,
+      date: now(),
+    });
+    saveAll();
+    toast(`Pengeluaran ${rp(amt)} dicatat!`);
+    document.getElementById("expenseForm").reset();
+    fullRefresh();
   });
 }
 
 // ======================== LAPORAN PDF ========================
 function setupReport() {
-  const monthSelect = document.getElementById("monthSelect");
-  const months = [
-    "Januari",
-    "Februari",
-    "Maret",
-    "April",
-    "Mei",
-    "Juni",
-    "Juli",
-    "Agustus",
-    "September",
-    "Oktober",
-    "November",
-    "Desember",
-  ];
-  const currentYear = new Date().getFullYear();
+  const sel = document.getElementById("monthSelect");
   for (let i = 0; i < 12; i++) {
-    const option = document.createElement("option");
-    option.value = `${currentYear}-${String(i + 1).padStart(2, "0")}`;
-    option.text = `${months[i]} ${currentYear}`;
-    monthSelect.appendChild(option);
+    const o = document.createElement("option");
+    o.value = `${new Date().getFullYear()}-${String(i + 1).padStart(2, "0")}`;
+    o.text = `${["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Ags", "Sep", "Okt", "Nov", "Des"][i]} ${new Date().getFullYear()}`;
+    sel.appendChild(o);
   }
-  monthSelect.value = `${currentYear}-${String(new Date().getMonth() + 1).padStart(2, "0")}`;
+  sel.value = `${new Date().getFullYear()}-${String(new Date().getMonth() + 1).padStart(2, "0")}`;
   document
     .getElementById("printReportBtn")
     .addEventListener("click", () => generatePDF());
 }
-
 async function generatePDF() {
-  const monthVal = document.getElementById("monthSelect").value;
-  const [year, month] = monthVal.split("-");
-  const monthNames = [
-    "Januari",
-    "Februari",
-    "Maret",
-    "April",
-    "Mei",
-    "Juni",
-    "Juli",
-    "Agustus",
-    "September",
-    "Oktober",
-    "November",
-    "Desember",
-  ];
-  const monthName = monthNames[parseInt(month) - 1];
+  const [year, month] = document.getElementById("monthSelect").value.split("-"),
+    monthName = [
+      "Januari",
+      "Februari",
+      "Maret",
+      "April",
+      "Mei",
+      "Juni",
+      "Juli",
+      "Agustus",
+      "September",
+      "Oktober",
+      "November",
+      "Desember",
+    ][parseInt(month) - 1];
   const filtered = transactions.filter((t) =>
     t.date.startsWith(`${year}-${month}`),
   );
-  const incomeTotal = filtered
-    .filter((t) => t.type === "income")
-    .reduce((s, t) => s + t.amount, 0);
-  const expenseTotal = filtered
-    .filter((t) => t.type === "expense")
-    .reduce((s, t) => s + t.amount, 0);
-  const balance = incomeTotal - expenseTotal;
-  const arrearsStatus = getAllArrearsStatus();
-  const totalOwed = arrearsStatus
-    .filter((m) => m.isActive)
-    .reduce((sum, m) => sum + m.totalOwed, 0);
-  const membersWithArrears = arrearsStatus.filter(
-    (m) => m.isActive && m.totalOwed > 0,
-  );
-  const isActive = isArrearsActive();
-  const { jsPDF } = window.jspdf;
-  const doc = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+  const inc = filtered
+      .filter((t) => t.type === "income")
+      .reduce((s, t) => s + t.amount, 0),
+    exp = filtered
+      .filter((t) => t.type === "expense")
+      .reduce((s, t) => s + t.amount, 0);
+  const stats = getAllStatus(),
+    totalAr = stats.filter((m) => m.isActive).reduce((s, m) => s + m.total, 0),
+    arMembers = stats.filter((m) => m.isActive && m.total > 0);
+  const { jsPDF } = window.jspdf,
+    doc = new jsPDF();
   doc.setFontSize(18);
   doc.text("LAPORAN KAS IRMANUFA", 105, 20, { align: "center" });
   doc.setFontSize(12);
   doc.text(`Periode: ${monthName} ${year}`, 105, 30, { align: "center" });
-  doc.text("Ikatan Remaja Masjid Jami Nurul Falah Desa Ujungjaya", 105, 38, {
+  doc.text("Ikatan Remaja Masjid Jami Nurul Falah", 105, 38, {
     align: "center",
   });
   doc.setFontSize(11);
-  doc.text(`Pemasukan: ${formatRupiah(incomeTotal)}`, 20, 55);
-  doc.text(`Pengeluaran: ${formatRupiah(expenseTotal)}`, 20, 63);
-  doc.text(`Saldo: ${formatRupiah(balance)}`, 20, 71);
-  if (!isActive) doc.text(`Tunggakan: AKTIF MULAI 8 MEI 2026`, 20, 79);
-  else {
-    doc.text(`Total Tunggakan: ${formatRupiah(totalOwed)}`, 20, 79);
-    doc.text(`Anggota Tunggakan: ${membersWithArrears.length} orang`, 20, 87);
-  }
-  doc.line(20, 94, 190, 94);
-  doc.text("Rincian Transaksi:", 20, 104);
-  let y = 114;
+  doc.text(`Pemasukan: ${rp(inc)}`, 20, 55);
+  doc.text(`Pengeluaran: ${rp(exp)}`, 20, 63);
+  doc.text(`Saldo: ${rp(inc - exp)}`, 20, 71);
+  doc.text(
+    isArrearsActive()
+      ? `Total Tunggakan: ${rp(totalAr)}`
+      : "Tunggakan: Mulai 8 Mei 2026",
+    20,
+    79,
+  );
+  doc.line(20, 88, 190, 88);
+  doc.text("Rincian Transaksi:", 20, 98);
+  let y = 108;
   filtered.slice(0, 18).forEach((t) => {
-    if (y > 270) return;
-    doc.text(
-      `${t.date.slice(0, 10)} - ${t.type === "income" ? "Pemasukan" : "Pengeluaran"} - ${t.description.substring(0, 35)} - ${formatRupiah(t.amount)}`,
-      20,
-      y,
-    );
-    y += 7;
-  });
-  if (isActive && membersWithArrears.length > 0) {
-    y += 10;
-    doc.text("Daftar Tunggakan Anggota Aktif:", 20, y);
-    y += 7;
-    membersWithArrears.slice(0, 15).forEach((m) => {
-      if (y > 270) return;
+    if (y < 270) {
       doc.text(
-        `${m.name} - ${formatRupiah(m.totalOwed)} (${m.weeksOwedCount} minggu)`,
-        25,
+        `${t.date.slice(0, 10)} - ${t.type === "income" ? "Pemasukan" : "Pengeluaran"} - ${t.description.substring(0, 35)} - ${rp(t.amount)}`,
+        20,
         y,
       );
+      y += 7;
+    }
+  });
+  if (arMembers.length) {
+    y += 5;
+    doc.text("Daftar Tunggakan:", 20, y);
+    y += 7;
+    arMembers.slice(0, 10).forEach((m) => {
+      doc.text(`${m.name} - ${rp(m.total)} (${m.weeks} minggu)`, 25, y);
       y += 6;
     });
   }
-  y += 10;
-  doc.text(`Dicetak: ${getCurrentDateTime()}`, 20, y);
-  doc.line(20, y + 10, 190, y + 10);
-  doc.text("Mengetahui,", 140, y + 25);
-  doc.text("Ketua Umum,", 140, y + 45);
-  doc.text("Bendahara I,", 20, y + 45);
-  doc.text("Bendahara II,", 80, y + 45);
-  doc.text("(Agung Ubaidillah)", 140, y + 55);
-  doc.text("(Nursiva Salsabila)", 20, y + 55);
-  doc.text("(Fahri Maulana)", 80, y + 55);
+  doc.text(`Dicetak: ${now()}`, 20, y + 10);
+  doc.line(20, y + 20, 190, y + 20);
+  doc.text("Mengetahui,", 140, y + 35);
+  doc.text("Ketua Umum,", 140, y + 55);
+  doc.text("Bendahara I,", 20, y + 55);
+  doc.text("Bendahara II,", 80, y + 55);
+  doc.text("(Agung Ubaidillah)", 140, y + 65);
+  doc.text("(Nursiva Salsabila)", 20, y + 65);
+  doc.text("(Fahri Maulana)", 80, y + 65);
   doc.save(`Laporan_Kas_IRMANUFA_${monthName}_${year}.pdf`);
-  showToast("PDF berhasil diunduh!", "success");
+  toast("PDF berhasil diunduh!");
 }
 
 // ======================== WHATSAPP ========================
 function setupWhatsApp() {
-  const waPeriod = document.getElementById("waPeriod");
-  const customDateGroup = document.getElementById("customDateGroup");
-  waPeriod.addEventListener("change", () => {
-    customDateGroup.style.display =
-      waPeriod.value === "custom" ? "block" : "none";
-  });
   document
-    .getElementById("sendWABtn")
-    .addEventListener("click", sendWhatsAppReport);
+    .getElementById("waPeriod")
+    .addEventListener(
+      "change",
+      () =>
+        (document.getElementById("customDateGroup").style.display =
+          document.getElementById("waPeriod").value === "custom"
+            ? "block"
+            : "none"),
+    );
+  document.getElementById("sendWABtn").addEventListener("click", sendWA);
+  document
+    .getElementById("yearlyReportBtn")
+    ?.addEventListener("click", sendYearlyReport);
 }
 
-function getFilteredTransactionsByPeriod(period, customStart, customEnd) {
-  const now = new Date();
-  let startDate, endDate;
+function getTransByPeriod(period, s, e) {
+  const n = new Date();
+  let sd, ed;
   switch (period) {
     case "today":
-      startDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-      endDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      sd = new Date(n.setHours(0, 0, 0, 0));
+      ed = new Date(n.setHours(23, 59, 59, 999));
       break;
     case "yesterday":
-      startDate = new Date(
-        now.getFullYear(),
-        now.getMonth(),
-        now.getDate() - 1,
-      );
-      endDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      sd = new Date(n.setDate(n.getDate() - 1));
+      sd.setHours(0, 0, 0, 0);
+      ed = new Date(sd);
+      ed.setHours(23, 59, 59, 999);
       break;
     case "week":
-      startDate = new Date(now);
-      startDate.setDate(now.getDate() - now.getDay());
-      startDate.setHours(0, 0, 0, 0);
-      endDate = new Date(now);
-      endDate.setDate(now.getDate() + (6 - now.getDay()));
-      endDate.setHours(23, 59, 59, 999);
+      sd = new Date(n);
+      sd.setDate(n.getDate() - n.getDay());
+      sd.setHours(0, 0, 0, 0);
+      ed = new Date(sd);
+      ed.setDate(sd.getDate() + 6);
+      ed.setHours(23, 59, 59, 999);
       break;
     case "month":
-      startDate = new Date(now.getFullYear(), now.getMonth(), 1);
-      endDate = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+      sd = new Date(n.getFullYear(), n.getMonth(), 1);
+      ed = new Date(n.getFullYear(), n.getMonth() + 1, 0);
+      ed.setHours(23, 59, 59, 999);
       break;
     case "custom":
-      startDate = new Date(customStart);
-      endDate = new Date(customEnd);
-      endDate.setHours(23, 59, 59, 999);
+      sd = new Date(s);
+      ed = new Date(e);
+      ed.setHours(23, 59, 59, 999);
       break;
     default:
       return [];
   }
   return transactions.filter((t) => {
-    const tDate = new Date(t.date);
-    return tDate >= startDate && tDate <= endDate;
+    const td = new Date(t.date);
+    return td >= sd && td <= ed;
   });
 }
-
-function getPayersByPeriod(period, customStart, customEnd) {
-  const now = new Date();
-  let startDate, endDate;
-  switch (period) {
-    case "today":
-      startDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-      endDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-      break;
-    case "yesterday":
-      startDate = new Date(
-        now.getFullYear(),
-        now.getMonth(),
-        now.getDate() - 1,
-      );
-      endDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-      break;
-    case "week":
-      startDate = new Date(now);
-      startDate.setDate(now.getDate() - now.getDay());
-      startDate.setHours(0, 0, 0, 0);
-      endDate = new Date(now);
-      endDate.setDate(now.getDate() + (6 - now.getDay()));
-      endDate.setHours(23, 59, 59, 999);
-      break;
-    case "month":
-      startDate = new Date(now.getFullYear(), now.getMonth(), 1);
-      endDate = new Date(now.getFullYear(), now.getMonth() + 1, 0);
-      break;
-    case "custom":
-      startDate = new Date(customStart);
-      endDate = new Date(customEnd);
-      endDate.setHours(23, 59, 59, 999);
-      break;
-    default:
-      return [];
-  }
-  const periodPayments = payments.filter((p) => {
-    const pDate = new Date(p.date);
-    return pDate >= startDate && pDate <= endDate;
-  });
-  const payersMap = new Map();
-  periodPayments.forEach((p) => {
-    const member = members.find((m) => m.code === p.memberCode);
-    if (member && isMemberActive(member)) {
-      const existing = payersMap.get(p.memberCode) || {
-        name: member.name,
-        total: 0,
-        count: 0,
-      };
-      existing.total += p.amount;
-      existing.count++;
-      payersMap.set(p.memberCode, existing);
+function getPayersByPeriod(period, s, e) {
+  const p = payments.filter((p) =>
+    getTransByPeriod(period, s, e).some((t) => t.date === p.date),
+  );
+  const map = new Map();
+  p.forEach((p) => {
+    const m = members.find((m) => m.code === p.memberCode);
+    if (m && isActive(m)) {
+      const ex = map.get(p.memberCode) || { name: m.name, total: 0, count: 0 };
+      ex.total += p.amount;
+      ex.count++;
+      map.set(p.memberCode, ex);
     }
   });
-  return Array.from(payersMap.values());
+  return Array.from(map.values());
 }
 
-function sendWhatsAppReport() {
-  const phoneNumber = document.getElementById("waNumber").value.trim();
-  const period = document.getElementById("waPeriod").value;
-  const reportType = document.getElementById("waReportType").value;
-  const customStart = document.getElementById("customStartDate")?.value;
-  const customEnd = document.getElementById("customEndDate")?.value;
-  if (!phoneNumber) {
-    showToast("Masukkan nomor WhatsApp!", "error");
+function sendWA() {
+  const num = document.getElementById("waNumber").value.trim();
+  if (!num) {
+    toast("Masukkan nomor WhatsApp!", "error");
     return;
   }
-  let cleanNumber = phoneNumber.replace(/[^0-9]/g, "");
-  if (cleanNumber.startsWith("0"))
-    cleanNumber = "62" + cleanNumber.substring(1);
-  if (!cleanNumber.startsWith("62")) cleanNumber = "62" + cleanNumber;
-  const filteredTrans = getFilteredTransactionsByPeriod(
-    period,
-    customStart,
-    customEnd,
-  );
-  const incomeTotal = filteredTrans
-    .filter((t) => t.type === "income")
-    .reduce((s, t) => s + t.amount, 0);
-  const expenseTotal = filteredTrans
-    .filter((t) => t.type === "expense")
-    .reduce((s, t) => s + t.amount, 0);
-  const balance = incomeTotal - expenseTotal;
-  let periodText = "";
-  switch (period) {
-    case "today":
-      periodText = "HARI INI";
-      break;
-    case "yesterday":
-      periodText = "KEMARIN";
-      break;
-    case "week":
-      periodText = "MINGGU INI";
-      break;
-    case "month":
-      periodText = "BULAN INI";
-      break;
-    case "custom":
-      periodText = `${customStart} s/d ${customEnd}`;
-      break;
-  }
-  let message = `📊 *LAPORAN KAS IRMANUFA*\n📅 Periode: ${periodText}\n🏷️ Kabinet Golden Generation\n━━━━━━━━━━━━━━━━━━━━\n\n`;
-
-  if (reportType === "summary" || reportType === "full") {
-    message += `💰 *RINGKASAN KAS*\n├ Pemasukan: ${formatRupiah(incomeTotal)}\n├ Pengeluaran: ${formatRupiah(expenseTotal)}\n└ Saldo: ${formatRupiah(balance)}\n\n`;
-  }
-
-  if (reportType === "payers" || reportType === "full") {
-    const payers = getPayersByPeriod(period, customStart, customEnd);
-    message += `👥 *DAFTAR ANGGOTA YANG BAYAR*\n`;
-    if (payers.length === 0) message += `└ Tidak ada pembayar\n\n`;
+  let clean = num.replace(/[^0-9]/g, "");
+  if (clean.startsWith("0")) clean = "62" + clean.substring(1);
+  if (!clean.startsWith("62")) clean = "62" + clean;
+  const period = document.getElementById("waPeriod").value,
+    type = document.getElementById("waReportType").value,
+    cs = document.getElementById("customStartDate")?.value,
+    ce = document.getElementById("customEndDate")?.value;
+  const trans = getTransByPeriod(period, cs, ce),
+    inc = trans
+      .filter((t) => t.type === "income")
+      .reduce((s, t) => s + t.amount, 0),
+    exp = trans
+      .filter((t) => t.type === "expense")
+      .reduce((s, t) => s + t.amount, 0);
+  let periodText = {
+    today: "HARI INI",
+    yesterday: "KEMARIN",
+    week: "MINGGU INI",
+    month: "BULAN INI",
+    custom: `${cs} s/d ${ce}`,
+  }[period];
+  let msg = `📊 *LAPORAN KAS IRMANUFA*\n📅 Periode: ${periodText}\n🏷️ Kabinet Golden Generation\n━━━━━━━━━━━━━━━━━━━━\n\n`;
+  if (type === "summary" || type === "full")
+    msg += `💰 *RINGKASAN KAS*\n├ Pemasukan: ${rp(inc)}\n├ Pengeluaran: ${rp(exp)}\n└ Saldo: ${rp(inc - exp)}\n\n`;
+  if (type === "payers" || type === "full") {
+    const p = getPayersByPeriod(period, cs, ce);
+    msg += `👥 *DAFTAR ANGGOTA YANG BAYAR*\n`;
+    if (!p.length) msg += `└ Tidak ada pembayar\n\n`;
     else {
-      payers.forEach((p, idx) => {
-        message += `${idx + 1}. ${p.name} - ${formatRupiah(p.total)} (${p.count}x)\n`;
-      });
-      message += `\n`;
+      p.forEach(
+        (pl, idx) =>
+          (msg += `${idx + 1}. ${pl.name} - ${rp(pl.total)} (${pl.count}x)\n`),
+      );
+      msg += `\n`;
     }
   }
-
-  if (reportType === "arrears") {
-    const isActive = isArrearsActive();
-    const arrearsStatus = getAllArrearsStatus();
-    const membersWithArrears = arrearsStatus.filter(
-      (m) => m.isActive && m.totalOwed > 0,
-    );
-    const totalOwed = membersWithArrears.reduce((s, m) => s + m.totalOwed, 0);
-    if (!isActive) {
-      message += `⚠️ *DATA TUNGGAKAN*\n└ Sistem tunggakan AKTIF MULAI 8 MEI 2026\n\n`;
-    } else {
-      message += `⚠️ *DATA TUNGGAKAN ANGGOTA AKTIF (Mulai 8 Mei 2026)*\n├ Total Tunggakan: ${formatRupiah(totalOwed)}\n├ Anggota Bermasalah: ${membersWithArrears.length} orang\n├ Rata-rata Tunggakan: ${formatRupiah(getAverageArrears())}\n\n`;
-      if (membersWithArrears.length > 0) {
-        message += `📋 *DETAIL TUNGGAKAN*\n`;
-        membersWithArrears.forEach((m, idx) => {
-          message += `${idx + 1}. ${m.name} - ${formatRupiah(m.totalOwed)} (${m.weeksOwedCount} minggu)\n`;
-        });
-        message += `\n`;
-      }
-    }
-  }
-
-  if (reportType === "full") {
-    message += `📋 *RINCIAN TRANSAKSI*\n`;
-    if (filteredTrans.length === 0) message += `└ Tidak ada transaksi\n`;
+  if (type === "arrears") {
+    const active = isArrearsActive(),
+      stats = getAllStatus(),
+      ar = stats.filter((m) => m.isActive && m.total > 0);
+    if (!active)
+      msg += `⚠️ *DATA TUNGGAKAN*\n└ Sistem tunggakan AKTIF MULAI 8 MEI 2026\n\n`;
     else {
-      filteredTrans.slice(0, 30).forEach((t) => {
-        message += `└ ${t.date.slice(0, 10)} ${t.type === "income" ? "+" : "-"} ${formatRupiah(t.amount)} - ${t.description.substring(0, 40)}\n`;
-      });
-      if (filteredTrans.length > 30)
-        message += `└ ... dan ${filteredTrans.length - 30} lainnya\n`;
+      msg += `⚠️ *DATA TUNGGAKAN*\n├ Total: ${rp(ar.reduce((s, m) => s + m.total, 0))}\n├ Anggota: ${ar.length} orang\n├ Rata-rata: ${rp(avgArrears())}\n\n`;
+      if (ar.length)
+        ar.forEach(
+          (m, idx) =>
+            (msg += `${idx + 1}. ${m.name} - ${rp(m.total)} (${m.weeks} minggu)\n`),
+        );
+      msg += `\n`;
     }
   }
-
-  message += `\n━━━━━━━━━━━━━━━━━━━━\n📱 IRMANUFA Kas Digital\n_Dicetak: ${getCurrentDateTime()}_`;
+  if (type === "full") {
+    msg += `📋 *RINCIAN TRANSAKSI*\n`;
+    if (!trans.length) msg += `└ Tidak ada transaksi\n`;
+    else
+      trans
+        .slice(0, 30)
+        .forEach(
+          (t) =>
+            (msg += `└ ${t.date.slice(0, 10)} ${t.type === "income" ? "+" : "-"} ${rp(t.amount)} - ${t.description.substring(0, 40)}\n`),
+        );
+    if (trans.length > 30) msg += `└ ... dan ${trans.length - 30} lainnya\n`;
+  }
+  msg += `\n━━━━━━━━━━━━━━━━━━━━\n📱 IRMANUFA Kas Digital\n_Dicetak: ${now()}_`;
   window.open(
-    `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`,
+    `https://wa.me/${clean}?text=${encodeURIComponent(msg)}`,
     "_blank",
   );
-  showToast("Membuka WhatsApp...", "success");
+  toast("Membuka WhatsApp...");
+}
+
+function sendYearlyReport() {
+  const tahun = new Date().getFullYear(),
+    num = document.getElementById("waNumber").value.trim();
+  if (!num) {
+    toast("Masukkan nomor WhatsApp!", "error");
+    return;
+  }
+  let clean = num.replace(/[^0-9]/g, "");
+  if (clean.startsWith("0")) clean = "62" + clean.substring(1);
+  const transTahun = transactions.filter((t) => t.date.startsWith(tahun));
+  const inc = transTahun
+    .filter((t) => t.type === "income")
+    .reduce((s, t) => s + t.amount, 0);
+  const exp = transTahun
+    .filter((t) => t.type === "expense")
+    .reduce((s, t) => s + t.amount, 0);
+  let msg = `📊 *LAPORAN TAHUNAN IRMANUFA ${tahun}*\n━━━━━━━━━━━━━━━━━━━━\n\n💰 *RINGKASAN TAHUNAN*\n├ Pemasukan: ${rp(inc)}\n├ Pengeluaran: ${rp(exp)}\n└ Saldo: ${rp(inc - exp)}\n\n📈 *PER BULAN*\n`;
+  for (let i = 1; i <= 12; i++) {
+    const bln = `${tahun}-${String(i).padStart(2, "0")}`;
+    const blnTrans = transactions.filter((t) => t.date.startsWith(bln));
+    const incBln = blnTrans
+      .filter((t) => t.type === "income")
+      .reduce((s, t) => s + t.amount, 0);
+    const expBln = blnTrans
+      .filter((t) => t.type === "expense")
+      .reduce((s, t) => s + t.amount, 0);
+    msg += `${["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Ags", "Sep", "Okt", "Nov", "Des"][i - 1]}: +${rp(incBln)} / -${rp(expBln)}\n`;
+  }
+  msg += `\n━━━━━━━━━━━━━━━━━━━━\n📱 IRMANUFA Kas Digital\n_Dicetak: ${now()}_`;
+  window.open(
+    `https://wa.me/${clean}?text=${encodeURIComponent(msg)}`,
+    "_blank",
+  );
 }
 
 // ======================== RESET DATA ========================
 function updateResetStats() {
-  const todayDate = getTodayDate();
-  const todayIncomes = transactions.filter(
-    (t) => t.type === "income" && t.date.startsWith(todayDate),
-  );
-  const todayExpenses = transactions.filter(
-    (t) => t.type === "expense" && t.date.startsWith(todayDate),
-  );
-  const todayIncomeTotal = todayIncomes.reduce((sum, t) => sum + t.amount, 0);
-  const todayExpenseTotal = todayExpenses.reduce((sum, t) => sum + t.amount, 0);
-  const todayPayers = new Set(
-    payments
-      .filter((p) => p.date.startsWith(todayDate))
-      .map((p) => p.memberCode),
-  ).size;
+  const td = today();
+  const inc = transactions.filter(
+      (t) => t.type === "income" && t.date.startsWith(td),
+    ),
+    exp = transactions.filter(
+      (t) => t.type === "expense" && t.date.startsWith(td),
+    );
   document.getElementById("todayTransCount").innerText =
-    todayIncomes.length + todayExpenses.length;
-  document.getElementById("todayIncomeTotal").innerText =
-    formatRupiah(todayIncomeTotal);
-  document.getElementById("todayExpenseTotal").innerText =
-    formatRupiah(todayExpenseTotal);
-  document.getElementById("todayPayersCount").innerText = todayPayers;
+    inc.length + exp.length;
+  document.getElementById("todayIncomeTotal").innerText = rp(
+    inc.reduce((s, t) => s + t.amount, 0),
+  );
+  document.getElementById("todayExpenseTotal").innerText = rp(
+    exp.reduce((s, t) => s + t.amount, 0),
+  );
+  document.getElementById("todayPayersCount").innerText = new Set(
+    payments.filter((p) => p.date.startsWith(td)).map((p) => p.memberCode),
+  ).size;
 }
-
 function setupDailyReset() {
-  const confirmReset = document.getElementById("confirmReset");
-  const resetDailyBtn = document.getElementById("resetDailyBtn");
-  const confirmResetAll = document.getElementById("confirmResetAll");
-  const resetAllBtn = document.getElementById("resetAllBtn");
-  if (confirmReset)
-    confirmReset.addEventListener("change", () => {
-      resetDailyBtn.disabled = !confirmReset.checked;
-    });
-  if (resetDailyBtn)
-    resetDailyBtn.addEventListener("click", () => {
-      const todayDate = getTodayDate();
-      const todayIncomes = transactions.filter(
-        (t) => t.type === "income" && t.date.startsWith(todayDate),
-      );
-      const todayExpenses = transactions.filter(
-        (t) => t.type === "expense" && t.date.startsWith(todayDate),
-      );
-      const todayPayments = payments.filter((p) =>
-        p.date.startsWith(todayDate),
-      );
-      if (
-        todayIncomes.length === 0 &&
-        todayExpenses.length === 0 &&
-        todayPayments.length === 0
-      ) {
-        showToast("Tidak ada data hari ini!", "info");
-        return;
-      }
-      showConfirm(
-        "Reset Hari Ini",
-        `Hapus ${todayIncomes.length} pemasukan, ${todayExpenses.length} pengeluaran, ${todayPayments.length} pembayaran?`,
-        () => {
-          transactions = transactions.filter(
-            (t) => !t.date.startsWith(todayDate),
-          );
-          payments = payments.filter((p) => !p.date.startsWith(todayDate));
-          saveAll();
-          showToast("Data hari ini dihapus!", "success");
-          confirmReset.checked = false;
-          resetDailyBtn.disabled = true;
-          updateResetStats();
-          updateDashboard();
-          renderTransactions();
-          renderMemberList();
-        },
-      );
-    });
-  if (confirmResetAll)
-    confirmResetAll.addEventListener("change", () => {
-      resetAllBtn.disabled = !confirmResetAll.checked;
-    });
-  if (resetAllBtn)
-    resetAllBtn.addEventListener("click", () => {
-      showConfirm(
-        "Reset Semua Data",
-        "⚠️ SEMUA DATA AKAN DIHAPUS! Tidak bisa dikembalikan!",
-        () => {
-          resetAllData();
-          showToast("Semua data dihapus!", "success");
-          confirmResetAll.checked = false;
-          resetAllBtn.disabled = true;
-          updateResetStats();
-          updateDashboard();
-          renderTransactions();
-          renderMemberList();
-        },
-      );
-    });
+  document
+    .getElementById("confirmReset")
+    ?.addEventListener(
+      "change",
+      () =>
+        (document.getElementById("resetDailyBtn").disabled =
+          !document.getElementById("confirmReset").checked),
+    );
+  document.getElementById("resetDailyBtn")?.addEventListener("click", () => {
+    const td = today();
+    const inc = transactions.filter(
+        (t) => t.type === "income" && t.date.startsWith(td),
+      ),
+      exp = transactions.filter(
+        (t) => t.type === "expense" && t.date.startsWith(td),
+      ),
+      pay = payments.filter((p) => p.date.startsWith(td));
+    if (!inc.length && !exp.length && !pay.length) {
+      toast("Tidak ada data hari ini!", "info");
+      return;
+    }
+    confirmDialog(
+      "Reset Hari Ini",
+      `Hapus ${inc.length} pemasukan, ${exp.length} pengeluaran, ${pay.length} pembayaran?`,
+      () => {
+        transactions = transactions.filter((t) => !t.date.startsWith(td));
+        payments = payments.filter((p) => !p.date.startsWith(td));
+        saveAll();
+        fullRefresh();
+        toast("Data hari ini dihapus!");
+        document.getElementById("confirmReset").checked = false;
+        document.getElementById("resetDailyBtn").disabled = true;
+      },
+    );
+  });
+  document
+    .getElementById("confirmResetAll")
+    ?.addEventListener(
+      "change",
+      () =>
+        (document.getElementById("resetAllBtn").disabled =
+          !document.getElementById("confirmResetAll").checked),
+    );
+  document.getElementById("resetAllBtn")?.addEventListener("click", () =>
+    confirmDialog(
+      "Reset Semua Data",
+      "⚠️ SEMUA DATA AKAN DIHAPUS! Tidak bisa dikembalikan!",
+      () => {
+        resetAll();
+        document.getElementById("confirmResetAll").checked = false;
+        document.getElementById("resetAllBtn").disabled = true;
+        toast("Semua data dihapus!");
+      },
+    ),
+  );
 }
 
-// ======================== NAVIGATION & CLOCK ========================
-function setupNavigation() {
-  const navBtns = document.querySelectorAll(".nav-btn");
-  const mobileHamburger = document.getElementById("mobileHamburger");
-  const sidebar = document.getElementById("sidebar");
-  const overlay = document.getElementById("overlay");
-  function closeSidebar() {
-    sidebar.classList.remove("open");
-    overlay.style.display = "none";
-  }
-  function openSidebar() {
-    sidebar.classList.add("open");
-    overlay.style.display = "block";
-  }
-  if (mobileHamburger) mobileHamburger.addEventListener("click", openSidebar);
-  if (overlay) overlay.addEventListener("click", closeSidebar);
-  navBtns.forEach((btn) => {
+// ======================== NAVIGASI ========================
+function setupNav() {
+  document.querySelectorAll(".nav-btn").forEach((btn) =>
     btn.addEventListener("click", () => {
-      const pageId = `page-${btn.dataset.page}`;
+      const page = `page-${btn.dataset.page}`;
       document
         .querySelectorAll(".page")
         .forEach((p) => p.classList.remove("active"));
-      document.getElementById(pageId).classList.add("active");
-      navBtns.forEach((b) => b.classList.remove("active"));
+      document.getElementById(page).classList.add("active");
+      document
+        .querySelectorAll(".nav-btn")
+        .forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      closeSidebar();
       if (btn.dataset.page === "payment") renderMemberList();
       if (btn.dataset.page === "members") renderMembersCrud();
       if (btn.dataset.page === "transactions") renderTransactions();
       if (btn.dataset.page === "dashboard") updateDashboard();
       if (btn.dataset.page === "dailyreset") updateResetStats();
-    });
+    }),
+  );
+  document.getElementById("mobileHamburger")?.addEventListener("click", () => {
+    document.getElementById("sidebar").classList.add("open");
+    document.getElementById("overlay").style.display = "block";
+  });
+  document.getElementById("overlay")?.addEventListener("click", () => {
+    document.getElementById("sidebar").classList.remove("open");
+    document.getElementById("overlay").style.display = "none";
   });
 }
-
 function updateClock() {
-  const clock = document.getElementById("liveClock");
-  if (clock) {
-    const update = () => {
-      clock.innerText =
+  const c = document.getElementById("liveClock");
+  if (c) {
+    const u = () =>
+      (c.innerText =
         new Date().toLocaleDateString("id-ID") +
         " | " +
-        new Date().toLocaleTimeString("id-ID");
-    };
-    update();
-    setInterval(update, 1000);
+        new Date().toLocaleTimeString("id-ID"));
+    u();
+    setInterval(u, 1000);
   }
 }
 
-// ======================== INITIALIZATION ========================
+// ======================== FULL REFRESH (FORCE UPDATE SEMUA TAMPILAN) ========================
+function fullRefresh() {
+  renderMemberList();
+  renderMembersCrud();
+  renderTransactions();
+  updateDashboard();
+  updateResetStats();
+  console.log("✅ FULL REFRESH - Semua tampilan telah diperbarui!");
+
+  // Tampilkan toast notifikasi bahwa data sudah terupdate
+  toast("Data telah diperbarui!", "info");
+}
+
+// ======================== EXPORT IMPORT ========================
+function exportData() {
+  const data = {
+    version: "2.0",
+    date: now(),
+    members,
+    transactions,
+    payments,
+    stats: {
+      income: totalIncome(),
+      expense: totalExpense(),
+      arrears: totalArrears(),
+    },
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], {
+    type: "application/json",
+  });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `irmanufa_backup_${new Date().toISOString().slice(0, 19).replace(/:/g, "-")}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast("Data berhasil diexport!");
+}
+function setupImport() {
+  document
+    .getElementById("exportDataBtn")
+    ?.addEventListener("click", exportData);
+  const importZone = document.getElementById("importZone"),
+    fileInput = document.getElementById("importFileInput"),
+    importModal = document.getElementById("importModal");
+  document
+    .getElementById("importDataBtn")
+    ?.addEventListener("click", () => (importModal.style.display = "flex"));
+  document
+    .getElementById("closeImportModal")
+    ?.addEventListener("click", () => (importModal.style.display = "none"));
+  importZone?.addEventListener("click", () => fileInput.click());
+  fileInput?.addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const data = JSON.parse(ev.target.result);
+        if (data.members && data.transactions && data.payments) {
+          document.getElementById("importPreview").innerHTML =
+            `<div style="background:#dcfce7;padding:10px;border-radius:12px">✅ Data valid! Anggota: ${data.members.length}, Transaksi: ${data.transactions.length}</div>`;
+          confirmDialog(
+            "Konfirmasi Import",
+            "Data yang ada akan diganti? Pastikan sudah backup!",
+            () => {
+              members = data.members;
+              transactions = data.transactions;
+              payments = data.payments;
+              saveAll();
+              fullRefresh();
+              toast("Import data berhasil!");
+              importModal.style.display = "none";
+              fileInput.value = "";
+              document.getElementById("importPreview").innerHTML = "";
+            },
+          );
+        } else throw new Error("Format tidak valid");
+      } catch (err) {
+        document.getElementById("importPreview").innerHTML =
+          `<div style="background:#fee2e2;padding:10px;border-radius:12px;color:#dc2626">❌ ${err.message}</div>`;
+      }
+    };
+    reader.readAsText(file);
+  });
+}
+
+// ======================== INIT ========================
 document.addEventListener("DOMContentLoaded", () => {
   loadData();
-  setupNavigation();
+  setupNav();
   setupExpenseForm();
   setupMemberForm();
   setupReport();
   setupWhatsApp();
   setupDailyReset();
+  setupTransactionFilters();
+  setupImport();
   updateClock();
-  updateDashboard();
-  renderTransactions();
-  updateResetStats();
+  fullRefresh(); // Initial refresh
 
   document
     .getElementById("addMemberBtn")
     ?.addEventListener("click", openAddModal);
   document
     .getElementById("searchInput")
-    ?.addEventListener("input", renderMemberList);
+    ?.addEventListener("input", () => renderMemberList());
   document
     .getElementById("divisionSelect")
-    ?.addEventListener("change", renderMemberList);
+    ?.addEventListener("change", () => renderMemberList());
   document
     .getElementById("closePaymentModal")
-    ?.addEventListener("click", closeCustomPaymentModal);
+    ?.addEventListener("click", closePaymentModal);
   document
     .getElementById("confirmPaymentBtn")
     ?.addEventListener("click", processCustomPayment);
   document
     .getElementById("clearAllTransactionsBtn")
     ?.addEventListener("click", () => {
-      if (transactions.length === 0) {
-        showToast("Tidak ada transaksi!", "info");
+      if (!transactions.length) {
+        toast("Tidak ada transaksi!", "info");
         return;
       }
-      showConfirm(
+      confirmDialog(
         "Hapus Semua",
         `Hapus ${transactions.length} transaksi?`,
         () => {
           transactions = [];
           payments = [];
           saveAll();
-          renderTransactions();
-          updateDashboard();
-          renderMemberList();
-          showToast("Semua transaksi dihapus!", "success");
+          fullRefresh();
+          toast("Semua transaksi dihapus!");
         },
       );
     });
-  document.querySelectorAll(".preset-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.getElementById("customAmount").value = btn.dataset.amount;
-    });
-  });
-  const modal = document.getElementById("memberModal");
+  document
+    .querySelectorAll(".preset-btn")
+    .forEach((btn) =>
+      btn.addEventListener(
+        "click",
+        () =>
+          (document.getElementById("customAmount").value = btn.dataset.amount),
+      ),
+    );
   document
     .querySelector(".modal-close")
-    ?.addEventListener("click", () => (modal.style.display = "none"));
+    ?.addEventListener(
+      "click",
+      () => (document.getElementById("memberModal").style.display = "none"),
+    );
   window.addEventListener("click", (e) => {
-    if (e.target === modal) modal.style.display = "none";
+    if (e.target === document.getElementById("memberModal"))
+      document.getElementById("memberModal").style.display = "none";
     if (e.target === document.getElementById("customPaymentModal"))
-      closeCustomPaymentModal();
+      closePaymentModal();
+    if (e.target === document.getElementById("importModal"))
+      document.getElementById("importModal").style.display = "none";
   });
 });
